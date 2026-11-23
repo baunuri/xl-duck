@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>XL Duck Playground</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --bg: #11151a; --panel: rgba(17, 21, 26, .82); --fg: #e6e9ee; --dim: #8c96a3; --line: #2a313a; --acc: #8fc4ff; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); overflow: hidden;
+               font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; -webkit-user-select: none; user-select: none; }
+  canvas { display: block; touch-action: none; }
+  .panel { position: absolute; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+  #hud { top: 10px; left: 10px; min-width: 150px; }
+  #pol { font-size: 16px; font-weight: 700; }
+  #err { color: #ff7a7a; white-space: pre-wrap; max-width: 80vw; }
+  #ctl { top: 10px; right: 10px; display: grid; grid-template-columns: auto auto; gap: 6px 8px; align-items: center; }
+  .dim { color: var(--dim); }
+  select, button, input { font: inherit; background: #1b2128; color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; }
+  button { cursor: pointer; touch-action: manipulation; }
+  input[type=range] { width: 90px; padding: 0; }
+  .stick { position: absolute; bottom: 22px; width: 130px; height: 130px; border-radius: 50%; touch-action: none;
+           background: rgba(17, 21, 26, .55); border: 1px solid var(--line); }
+  .stick .knob { position: absolute; left: 42px; top: 42px; width: 46px; height: 46px; border-radius: 50%;
+                 background: rgba(143, 196, 255, .85); pointer-events: none; }
+  .stick .lbl { position: absolute; width: 100%; top: -18px; text-align: center; color: var(--dim); font-size: 11px; }
+  #driveStick { left: 18px; }
+  #headStick { right: 18px; }
+  #shove { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); display: grid;
+           grid-template-columns: repeat(3, 38px); grid-template-rows: repeat(3, 38px); gap: 3px; }
+  #shove button { padding: 0; font-size: 16px; background: rgba(191, 41, 41, .75); border-color: #e05a5a; color: #fff; }
+  #shove button:active { background: #e03030; }
+  #shove span { display: grid; place-items: center; font-size: 10px; color: var(--dim); }
+  #keys { position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%); color: var(--dim); font-size: 10px; white-space: nowrap; }
+  #pose { top: 156px; right: 10px; display: none; grid-template-columns: auto auto auto; gap: 1px 8px; align-items: center;
+          font-size: 11px; padding: 5px 8px; }
+  #pose input[type=range] { height: 16px; margin: 0; }
+  #pose button { padding: 1px 6px; }
+  #pose.open { display: grid; }
+  #pose output { min-width: 4.5em; text-align: right; color: var(--dim); }
+  #pose input:disabled, #pose label.off { opacity: .35; }
+  @media (pointer: coarse) { #keys { display: none; } }
+  @media (max-width: 560px) { #pose { top: 100px; left: 10px; right: 10px; } #ctl { left: 10px; right: 10px; grid-template-columns: auto 1fr auto 1fr; padding: 6px 8px; }
+                              #ctl select { width: 100%; } #hud { top: 98px; font-size: 11px; padding: 6px 8px; } #pol { font-size: 14px; } }
+  @media (max-width: 420px) { #shove { grid-template-columns: repeat(3, 32px); grid-template-rows: repeat(3, 32px); bottom: 160px; } }
+</style>
+<script type="importmap">
+{ "imports": {
+    "three": "./node_modules/three/build/three.module.js",
+    "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="hud" class="panel">
+  <div id="pol">LOADING</div>
+  <div id="stats" class="dim"></div>
+  <div id="err"></div>
+</div>
+<div id="ctl" class="panel">
+  <label for="policy">policy</label><select id="policy"></select>
+  <label for="start">start</label><select id="start"></select>
+  <label for="push">shove</label><span><input id="push" type="range" min="0.3" max="1.5" step="0.1" value="0.8"> <span id="pushV"></span></span>
+  <button id="poseBtn" aria-expanded="false">head / body</button><button id="resetBtn">reset</button>
+  <button id="sitBtn" title="the firmware's Sit: stance, squat, then down onto the battery cradle; again: the stand net gets up">sit</button>
+  <button id="blBtn" aria-pressed="false" title="gearbox backlash as measured on the robot: legs 2.5°, neck 5°">backlash off</button>
+  <button id="fitBtn" aria-pressed="false" title="sim fitted to real walk logs: servos x0.7, trunk COM +8 mm, 10 ms command delay">real fit off</button>
+</div>
+<div id="pose" class="panel">
+  <label for="neck">neck</label><input id="neck" type="range" step="any"><output for="neck"></output>
+  <label for="hpitch">head pitch</label><input id="hpitch" type="range" step="any"><output for="hpitch"></output>
+  <label for="hyaw">head yaw</label><input id="hyaw" type="range" step="any"><output for="hyaw"></output>
+  <label for="hroll">head roll</label><input id="hroll" type="range" step="any"><output for="hroll"></output>
+  <label for="bz">body height</label><input id="bz" type="range" step="any"><output for="bz"></output>
+  <label for="broll">body roll</label><input id="broll" type="range" step="any"><output for="broll"></output>
+  <label for="bpitch">body pitch</label><input id="bpitch" type="range" step="any"><output for="bpitch"></output>
+  <span id="poseNote" class="dim" style="grid-column: 1 / 3; font-size: 11px"></span><button id="poseZero">center</button>
+</div>
+<div id="driveStick" class="stick"><div class="lbl">vx / turn</div><div class="knob"></div></div>
+<div id="headStick" class="stick"><div class="lbl">head</div><div class="knob"></div></div>
+<div id="shove">
+  <span></span><button data-d="1,0" aria-label="shove forward">&#9650;</button><span></span>
+  <button data-d="0,1" aria-label="shove left">&#9664;</button><span>shove</span><button data-d="0,-1" aria-label="shove right">&#9654;</button>
+  <span></span><button data-d="-1,0" aria-label="shove back">&#9660;</button><span></span>
+</div>
+<div id="keys">WS / sticks vx · QE turn · AD sideways · IJKL head · arrows shove · Backspace reset · drag to orbit</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

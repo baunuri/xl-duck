@@ -1,0 +1,166 @@
+{
+ "_doc": "Inline-skate sole (cad/build_skate_rx.py), drop-in for the TPU pad. Positions in metres in the foot site frame (left_foot / right_foot sites: old pad bottom under the foot centre, x forward, z up). Symmetric in y: both feet identical. Wheels: cylinders with axes along y. The wheel bottoms are ground_offset below the site (the robot stands that much taller). roll_clearance_deg: foot rolled about the wheel line until the sole touches (CAD; collision_boxes_roll_deg: the same for the boxes, ignoring the tread round). pitch_touch: foot pitched toe-/heel-down while rolling on that end's wheel.",
+ "wheel_radius": 0.024,
+ "wheel_width": 0.008,
+ "tire_width_contact": 0.0035,
+ "ground_offset": 0.037,
+ "ground_z": -0.037,
+ "sole_height": 0.049,
+ "pad_height": 0.012,
+ "wheelbase": 0.072,
+ "frame_width": 0.018,
+ "roll_clearance_deg": 57.3,
+ "collision_boxes_roll_deg": 58.1,
+ "left_foot": {
+  "wheels": [
+   {
+    "name": "front",
+    "center": [
+     0.036,
+     0.0,
+     -0.013
+    ]
+   },
+   {
+    "name": "rear",
+    "center": [
+     -0.036,
+     0.0,
+     -0.013
+    ]
+   }
+  ],
+  "collision_boxes": [
+   {
+    "name": "slab",
+    "center": [
+     0.0,
+     0.0,
+     0.007
+    ],
+    "half_size": [
+     0.038,
+     0.02425,
+     0.005
+    ]
+   },
+   {
+    "name": "flare",
+    "center": [
+     0.0,
+     0.0,
+     -0.001631
+    ],
+    "half_size": [
+     0.03293,
+     0.016,
+     0.003631
+    ]
+   },
+   {
+    "name": "frame",
+    "center": [
+     0.0,
+     0.0,
+     -0.0145
+    ],
+    "half_size": [
+     0.043,
+     0.009,
+     0.0045
+    ]
+   }
+  ],
+  "pitch_touch": {
+   "toe": {
+    "touch_pitch_deg": null,
+    "_note": "nothing but the wheel touches up to 80 deg"
+   },
+   "heel": {
+    "touch_pitch_deg": null,
+    "_note": "nothing but the wheel touches up to 80 deg"
+   }
+  }
+ },
+ "right_foot": {
+  "wheels": [
+   {
+    "name": "front",
+    "center": [
+     0.036,
+     0.0,
+     -0.013
+    ]
+   },
+   {
+    "name": "rear",
+    "center": [
+     -0.036,
+     0.0,
+     -0.013
+    ]
+   }
+  ],
+  "collision_boxes": [
+   {
+    "name": "slab",
+    "center": [
+     0.0,
+     0.0,
+     0.007
+    ],
+    "half_size": [
+     0.038,
+     0.02425,
+     0.005
+    ]
+   },
+   {
+    "name": "flare",
+    "center": [
+     0.0,
+     0.0,
+     -0.001631
+    ],
+    "half_size": [
+     0.03293,
+     0.016,
+     0.003631
+    ]
+   },
+   {
+    "name": "frame",
+    "center": [
+     0.0,
+     0.0,
+     -0.0145
+    ],
+    "half_size": [
+     0.043,
+     0.009,
+     0.0045
+    ]
+   }
+  ],
+  "pitch_touch": {
+   "toe": {
+    "touch_pitch_deg": null,
+    "_note": "nothing but the wheel touches up to 80 deg"
+   },
+   "heel": {
+    "touch_pitch_deg": null,
+    "_note": "nothing but the wheel touches up to 80 deg"
+   }
+  }
+ },
+ "mass_kg": {
+  "sole_printed_est": 0.0382,
+  "sole_solid": 0.0812,
+  "wheels_axles": 0.0311,
+  "wheel_rotating_each": 0.0117,
+  "pad_est": 0.0184,
+  "pad_solid": 0.046,
+  "added_per_foot_est": 0.0509,
+  "_note": "printed estimates: sole 3 walls + 25 % infill PLA; pad TPU at ~40 % effective fill (actual print settings unknown: weigh the old pad and correct). Hub PLA 40 % infill, tire an NBR O-ring. Bearing 3.5 g, M3x16 + nut 1.8 g. wheel_rotating_each: hub + O-ring + 60 % of the bearing."
+ }
+}

@@ -1,0 +1,21 @@
+1. interference (mm^3)
+   327 pairs checked
+2. yaw servos slide into the spine from the front
+   RX28_left_hip_yaw: clear over 60 mm
+   RX28_right_hip_yaw: clear over 60 mm
+   neck servo: arms screwed to its horns first, then down on the deck (3 screws per foot)
+3. screw driver access (5 mm shaft, 60 mm, straight out of each head)
+   47/47 reachable
+4. connectors (service: body shell off; plugs must fit with it on)
+   RX28_left_hip_yaw outer connector: plug room ok
+   RX28_left_hip_yaw inner connector: plug room ok
+   RX28_right_hip_yaw inner connector: plug room ok
+   RX28_right_hip_yaw outer connector: plug room ok
+5. thread material (ring r 1.1-2.4 over the engaged length, in the receiving part)
+   37/37 self-tapping screws have >= 80 % material round the thread (the rest take nuts)
+5b. nut room (bolted joints: the nut's envelope at the bolt's end must be clear)
+   10 nuts checked
+6. geometry hygiene (near-coincident cuts leave slivers: bad prints, failed meshes)
+   12 parts scanned
+
+PASS

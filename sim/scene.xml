@@ -1,0 +1,12 @@
+<mujoco model="xl_duck scene">
+  <include file="xl_duck.xml"/>
+  <visual><global offwidth="1280" offheight="960"/></visual>
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".85 .85 .85" rgb2=".75 .75 .75" width="512" height="512"/>
+    <material name="grid" texture="grid" texrepeat="8 8"/>
+  </asset>
+  <worldbody>
+    <light pos="0 0 2" dir="0 0 -1"/>
+    <geom name="floor" type="plane" size="2 2 0.01" material="grid"/>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,2141 @@
+{
+ "joints": {
+  "left_hip_yaw": {
+   "pos": [
+    0.0,
+    25.0,
+    166.9208372477908
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "parent": "trunk"
+  },
+  "left_hip_roll": {
+   "pos": [
+    0.0,
+    25.0,
+    146.9442167088725
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "parent": "left_hip_yaw"
+  },
+  "left_hip_pitch": {
+   "pos": [
+    0.0,
+    76.22438566645357,
+    146.9442167088725
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "parent": "left_hip_roll"
+  },
+  "left_knee": {
+   "pos": [
+    -56.742394624577535,
+    76.22438566645357,
+    106.17844262321324
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "parent": "left_hip_pitch"
+  },
+  "left_ankle": {
+   "pos": [
+    -56.742394624577535,
+    61.22438566645357,
+    38.706334268777
+   ],
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "parent": "left_knee"
+  },
+  "right_hip_yaw": {
+   "pos": [
+    0.0,
+    -25.0,
+    166.9208372477908
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "parent": "trunk"
+  },
+  "right_hip_roll": {
+   "pos": [
+    0.0,
+    -25.0,
+    146.9442167088725
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "parent": "right_hip_yaw"
+  },
+  "right_hip_pitch": {
+   "pos": [
+    0.0,
+    -76.22662053892128,
+    146.9442167088725
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "parent": "right_hip_roll"
+  },
+  "right_knee": {
+   "pos": [
+    -56.742394624577535,
+    -76.22662053892128,
+    106.17844262321324
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "parent": "right_hip_pitch"
+  },
+  "right_ankle": {
+   "pos": [
+    -56.742394624577535,
+    -61.22662053892128,
+    38.706334268777
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "parent": "right_knee"
+  },
+  "neck_pitch": {
+   "pos": [
+    26.0,
+    20.250000000003,
+    236.0
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "parent": "trunk"
+  },
+  "head_pitch": {
+   "pos": [
+    26.0,
+    20.250000000003,
+    315.5315481713185
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "parent": "neck_pitch"
+  },
+  "head_yaw": {
+   "pos": [
+    26.0,
+    0.0,
+    346.89116965611896
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "parent": "head_pitch"
+  },
+  "head_roll": {
+   "pos": [
+    1.0,
+    0.0,
+    370.39116965611896
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "parent": "head_yaw"
+  },
+  "mouth": {
+   "pos": [
+    26.0,
+    58.5,
+    379.491169656119
+   ],
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "parent": "head_roll"
+  }
+ },
+ "servo_types": {
+  "RX28": {
+   "mass": 0.072,
+   "bbox": [
+    [
+     -17.974385666450566,
+     -12.165774179542533,
+     -40.500000000006
+    ],
+    [
+     17.97662053891829,
+     38.765774085659245,
+     0.0
+    ]
+   ],
+   "check": {
+    "prism": {
+     "poly": [
+      [
+       17.80261288957158,
+       -6.807065847186141
+      ],
+      [
+       17.80261288957158,
+       33.409000939501595
+      ],
+      [
+       12.61062414341707,
+       38.6009896856561
+      ],
+      [
+       -12.606454084750823,
+       38.6009896856561
+      ],
+      [
+       -17.800378017102226,
+       33.4070657533047
+      ],
+      [
+       -17.800378017102226,
+       -6.809001033386441
+      ],
+      [
+       -12.608389270949269,
+       -12.000989779539397
+      ],
+      [
+       12.608688957218325,
+       -12.000989779539397
+      ]
+     ],
+     "z": [
+      -38.500000000006,
+      -2.0
+     ]
+    },
+    "horns": [
+     {
+      "center": [
+       0.0,
+       0.0,
+       -1.0
+      ],
+      "axis": "z",
+      "radius": 11.0,
+      "half": 1.0
+     },
+     {
+      "center": [
+       0.0,
+       0.0,
+       1.5
+      ],
+      "axis": "z",
+      "radius": 4.0,
+      "half": 1.5
+     },
+     {
+      "center": [
+       0.0,
+       0.0,
+       -39.500000000006
+      ],
+      "axis": "z",
+      "radius": 11.0,
+      "half": 1.0
+     },
+     {
+      "center": [
+       0.0,
+       0.0,
+       -42.000000000006
+      ],
+      "axis": "z",
+      "radius": 4.0,
+      "half": 1.5
+     }
+    ]
+   },
+   "mesh": "cad/vendor/meshes/RX28.stl"
+  }
+ },
+ "servos": {
+  "left_hip_yaw": {
+   "type": "RX28",
+   "link": "trunk",
+   "pos": [
+    0.0,
+    25.0,
+    166.9208372477908
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    0.0,
+    0.7071067811865476,
+    -0.7071067811865475,
+    0.0
+   ]
+  },
+  "left_hip_roll": {
+   "type": "RX28",
+   "link": "left_hip_yaw",
+   "pos": [
+    20.250000000003,
+    25.0,
+    146.9442167088725
+   ],
+   "idler": true,
+   "quat_wxyz": [
+    -0.5,
+    0.5,
+    -0.5,
+    0.5
+   ]
+  },
+  "left_hip_pitch": {
+   "type": "RX28",
+   "link": "left_hip_pitch",
+   "pos": [
+    0.0,
+    55.974385666450566,
+    146.9442167088725
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    0.5,
+    0.5,
+    -0.5,
+    0.5
+   ]
+  },
+  "left_knee": {
+   "type": "RX28",
+   "link": "left_hip_pitch",
+   "pos": [
+    -56.742394624577535,
+    55.974385666450566,
+    106.17844262321324
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    0.7071067811865476,
+    0.7071067811865475,
+    0.0,
+    0.0
+   ]
+  },
+  "left_ankle": {
+   "type": "RX28",
+   "link": "left_knee",
+   "pos": [
+    -56.742394624577535,
+    40.974385666450566,
+    38.706334268777
+   ],
+   "idler": true,
+   "quat_wxyz": [
+    0.7071067811865476,
+    0.7071067811865475,
+    0.0,
+    0.0
+   ]
+  },
+  "right_hip_yaw": {
+   "type": "RX28",
+   "link": "trunk",
+   "pos": [
+    0.0,
+    -25.0,
+    166.9208372477908
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    0.0,
+    0.7071067811865476,
+    -0.7071067811865475,
+    0.0
+   ]
+  },
+  "right_hip_roll": {
+   "type": "RX28",
+   "link": "right_hip_yaw",
+   "pos": [
+    20.250000000003,
+    -25.0,
+    146.9442167088725
+   ],
+   "idler": true,
+   "quat_wxyz": [
+    -0.5,
+    0.5,
+    -0.5,
+    0.5
+   ]
+  },
+  "right_hip_pitch": {
+   "type": "RX28",
+   "link": "right_hip_pitch",
+   "pos": [
+    0.0,
+    -55.97662053891829,
+    146.9442167088725
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    -0.5,
+    0.5,
+    -0.5,
+    -0.5
+   ]
+  },
+  "right_knee": {
+   "type": "RX28",
+   "link": "right_hip_pitch",
+   "pos": [
+    -56.742394624577535,
+    -55.97662053891829,
+    106.17844262321324
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    0.0,
+    0.0,
+    0.7071067811865476,
+    0.7071067811865475
+   ]
+  },
+  "right_ankle": {
+   "type": "RX28",
+   "link": "right_knee",
+   "pos": [
+    -56.742394624577535,
+    -40.97662053891829,
+    38.706334268777
+   ],
+   "idler": true,
+   "quat_wxyz": [
+    0.0,
+    0.0,
+    0.7071067811865476,
+    0.7071067811865475
+   ]
+  },
+  "neck_pitch": {
+   "type": "RX28",
+   "link": "neck_pitch",
+   "pos": [
+    26.0,
+    20.250000000003,
+    236.0
+   ],
+   "idler": true,
+   "quat_wxyz": [
+    0.0,
+    0.0,
+    0.7071067811865476,
+    0.7071067811865475
+   ]
+  },
+  "head_pitch": {
+   "type": "RX28",
+   "link": "neck_pitch",
+   "pos": [
+    26.0,
+    20.250000000003,
+    315.5315481713185
+   ],
+   "idler": true,
+   "quat_wxyz": [
+    0.7071067811865476,
+    -0.7071067811865475,
+    0.0,
+    0.0
+   ]
+  },
+  "head_yaw": {
+   "type": "RX28",
+   "link": "head_yaw",
+   "pos": [
+    26.0,
+    0.0,
+    346.89116965611896
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  "head_roll": {
+   "type": "RX28",
+   "link": "head_yaw",
+   "pos": [
+    1.0,
+    0.0,
+    370.39116965611896
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    0.0,
+    0.7071067811865476,
+    0.0,
+    0.7071067811865475
+   ]
+  },
+  "mouth": {
+   "type": "RX28",
+   "link": "head_roll",
+   "pos": [
+    26.0,
+    58.5,
+    379.491169656119
+   ],
+   "idler": false,
+   "quat_wxyz": [
+    -0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "feet": {
+  "left": {
+   "center": [
+    -48.742394624577535,
+    61.22438566645357,
+    0.0
+   ],
+   "size": [
+    76.0,
+    50.500000000006,
+    12.0
+   ],
+   "mesh": "cad/vendor/meshes/foot_rx.stl",
+   "volume_mm3": 38055.12478535292
+  },
+  "right": {
+   "center": [
+    -48.742394624577535,
+    -61.22662053892128,
+    0.0
+   ],
+   "size": [
+    76.0,
+    50.500000000006,
+    12.0
+   ],
+   "mesh": "cad/vendor/meshes/foot_rx.stl",
+   "volume_mm3": 38055.12478535292
+  }
+ },
+ "brackets": [
+  {
+   "name": "left_yaw_saddle",
+   "link": "left_hip_yaw",
+   "mesh": "cad/vendor/meshes/rx_left_yaw_saddle.stl",
+   "volume_mm3": 14519.997686029517,
+   "check_meshes": [
+    "cad/vendor/meshes/rx_left_yaw_saddle~0.stl"
+   ],
+   "center": [
+    -1.7763568394002505e-15,
+    24.999999999999996,
+    149.12073282811235
+   ],
+   "size": [
+    40.8182752046843,
+    36.9182752046783,
+    35.600208839356895
+   ]
+  },
+  {
+   "name": "left_roll_u",
+   "link": "left_hip_roll",
+   "mesh": "cad/vendor/meshes/rx_left_roll_u.stl",
+   "volume_mm3": 16222.098956050155,
+   "check_meshes": [
+    "cad/vendor/meshes/rx_left_roll_u~0.stl",
+    "cad/vendor/meshes/rx_left_roll_u~1.stl",
+    "cad/vendor/meshes/rx_left_roll_u~2.stl"
+   ],
+   "center": [
+    -1.7763568394002505e-15,
+    32.469899087281824,
+    146.9442167088725
+   ],
+   "size": [
+    50.50000000000631,
+    47.0089731583375,
+    31.99032285524737
+   ]
+  },
+  {
+   "name": "left_thigh_in",
+   "link": "left_hip_pitch",
+   "mesh": "cad/vendor/meshes/rx_left_thigh_in.stl",
+   "volume_mm3": 4002.917460742521,
+   "material": "black",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_left_thigh_in~0.stl"
+   ],
+   "center": [
+    -42.12119733249841,
+    59.34938566645053,
+    136.29147327555722
+   ],
+   "size": [
+    66.44239466499681,
+    2.75,
+    58.50548694718164
+   ]
+  },
+  {
+   "name": "left_thigh_out",
+   "link": "left_hip_pitch",
+   "mesh": "cad/vendor/meshes/rx_left_thigh_out.stl",
+   "volume_mm3": 4002.9184809347807,
+   "material": "black",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_left_thigh_out~0.stl"
+   ],
+   "center": [
+    -42.12119733249841,
+    92.09938566645056,
+    136.29147327555722
+   ],
+   "size": [
+    66.44239466499681,
+    2.7500000000000426,
+    58.50548694718164
+   ]
+  },
+  {
+   "name": "left_shin",
+   "link": "left_knee",
+   "mesh": "cad/vendor/meshes/rx_left_shin.stl",
+   "volume_mm3": 23834.65571114637,
+   "material": "black",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_left_shin~0.stl",
+    "cad/vendor/meshes/rx_left_shin~1.stl",
+    "cad/vendor/meshes/rx_left_shin~2.stl",
+    "cad/vendor/meshes/rx_left_shin~3.stl"
+   ],
+   "center": [
+    -56.74239462457755,
+    54.69938566645056,
+    84.43996915980696
+   ],
+   "size": [
+    36.00000000000004,
+    33.45,
+    75.46726978205993
+   ]
+  },
+  {
+   "name": "left_foot",
+   "link": "left_ankle",
+   "mesh": "cad/vendor/meshes/rx_left_foot.stl",
+   "volume_mm3": 22638.306756610295,
+   "check_meshes": [
+    "cad/vendor/meshes/rx_left_foot~0.stl",
+    "cad/vendor/meshes/rx_left_foot~1.stl",
+    "cad/vendor/meshes/rx_left_foot~2.stl"
+   ],
+   "center": [
+    -48.41282582340797,
+    61.22438566645357,
+    33.35123170543797
+   ],
+   "size": [
+    78.30698160818704,
+    53.466119210532185,
+    42.702463410875936
+   ]
+  },
+  {
+   "name": "left_thigh_cowl",
+   "link": "left_hip_pitch",
+   "mesh": "cad/vendor/meshes/rx_left_thigh_cowl.stl",
+   "volume_mm3": 17357.172644601862,
+   "material": "white",
+   "check_meshes": [],
+   "center": [
+    -30.969715074246494,
+    77.47438566645053,
+    130.8372455884671
+   ],
+   "size": [
+    94.37005126136336,
+    39.00000000000004,
+    76.2662560724327
+   ]
+  },
+  {
+   "name": "right_yaw_saddle",
+   "link": "right_hip_yaw",
+   "mesh": "cad/vendor/meshes/rx_right_yaw_saddle.stl",
+   "volume_mm3": 14519.997686029485,
+   "check_meshes": [
+    "cad/vendor/meshes/rx_right_yaw_saddle~0.stl"
+   ],
+   "center": [
+    -1.7763568394002505e-15,
+    -24.999999999999996,
+    149.12073282811235
+   ],
+   "size": [
+    40.8182752046843,
+    36.9182752046783,
+    35.600208839356895
+   ]
+  },
+  {
+   "name": "right_roll_u",
+   "link": "right_hip_roll",
+   "mesh": "cad/vendor/meshes/rx_right_roll_u.stl",
+   "volume_mm3": 16222.701677498293,
+   "check_meshes": [
+    "cad/vendor/meshes/rx_right_roll_u~0.stl",
+    "cad/vendor/meshes/rx_right_roll_u~1.stl",
+    "cad/vendor/meshes/rx_right_roll_u~2.stl"
+   ],
+   "center": [
+    0.0,
+    -32.47101652351569,
+    146.9442167088725
+   ],
+   "size": [
+    50.50000000000631,
+    47.01120803080522,
+    31.99032285524737
+   ]
+  },
+  {
+   "name": "right_thigh_in",
+   "link": "right_hip_pitch",
+   "mesh": "cad/vendor/meshes/rx_right_thigh_in.stl",
+   "volume_mm3": 4002.901023386787,
+   "material": "black",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_right_thigh_in~0.stl"
+   ],
+   "center": [
+    -42.12119733242655,
+    -59.35162053891827,
+    136.2903680440245
+   ],
+   "size": [
+    66.44239466485311,
+    2.75,
+    58.50769741053456
+   ]
+  },
+  {
+   "name": "right_thigh_out",
+   "link": "right_hip_pitch",
+   "mesh": "cad/vendor/meshes/rx_right_thigh_out.stl",
+   "volume_mm3": 4002.9016977928145,
+   "material": "black",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_right_thigh_out~0.stl"
+   ],
+   "center": [
+    -42.12119733242655,
+    -92.10162053891827,
+    136.2903680440245
+   ],
+   "size": [
+    66.44239466485311,
+    2.750000000000071,
+    58.50769741053456
+   ]
+  },
+  {
+   "name": "right_shin",
+   "link": "right_knee",
+   "mesh": "cad/vendor/meshes/rx_right_shin.stl",
+   "volume_mm3": 23835.173392300716,
+   "material": "black",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_right_shin~0.stl",
+    "cad/vendor/meshes/rx_right_shin~1.stl",
+    "cad/vendor/meshes/rx_right_shin~2.stl",
+    "cad/vendor/meshes/rx_right_shin~3.stl"
+   ],
+   "center": [
+    -56.74239462457755,
+    -54.70162053891826,
+    84.43996915980696
+   ],
+   "size": [
+    36.00000000000004,
+    33.45000000000001,
+    75.46726978205993
+   ]
+  },
+  {
+   "name": "right_foot",
+   "link": "right_ankle",
+   "mesh": "cad/vendor/meshes/rx_right_foot.stl",
+   "volume_mm3": 22638.306757828403,
+   "check_meshes": [
+    "cad/vendor/meshes/rx_right_foot~0.stl",
+    "cad/vendor/meshes/rx_right_foot~1.stl",
+    "cad/vendor/meshes/rx_right_foot~2.stl"
+   ],
+   "center": [
+    -48.41282582340797,
+    -61.22662053892128,
+    33.35123170543797
+   ],
+   "size": [
+    78.30698160818704,
+    53.466119210532185,
+    42.702463410875936
+   ]
+  },
+  {
+   "name": "right_thigh_cowl",
+   "link": "right_hip_pitch",
+   "mesh": "cad/vendor/meshes/rx_right_thigh_cowl.stl",
+   "volume_mm3": 17357.097288619716,
+   "material": "white",
+   "check_meshes": [],
+   "center": [
+    -30.970730281140902,
+    -77.47662053891831,
+    130.83612815223316
+   ],
+   "size": [
+    94.37208167515217,
+    39.000000000000036,
+    76.26402119996509
+   ]
+  },
+  {
+   "name": "neck_coupler",
+   "link": "neck_pitch",
+   "mesh": "cad/vendor/meshes/rx_neck_coupler.stl",
+   "volume_mm3": 3135.4746264116798,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_neck_coupler~0.stl",
+    "cad/vendor/meshes/rx_neck_coupler~1.stl"
+   ],
+   "center": [
+    26.000000000000004,
+    0.5000000000030038,
+    275.76575
+   ],
+   "size": [
+    37.20000000000001,
+    35.5,
+    27.73150000000004
+   ]
+  },
+  {
+   "name": "pitch_u",
+   "link": "head_pitch",
+   "mesh": "cad/vendor/meshes/rx_pitch_u.stl",
+   "volume_mm3": 17900.723212268676,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_pitch_u~0.stl",
+    "cad/vendor/meshes/rx_pitch_u~1.stl"
+   ],
+   "center": [
+    26.0,
+    0.0,
+    323.21135891371875
+   ],
+   "size": [
+    32.0,
+    48.500000000006004,
+    47.35962148480047
+   ]
+  },
+  {
+   "name": "yoke",
+   "link": "head_yaw",
+   "mesh": "cad/vendor/meshes/rx_yoke.stl",
+   "volume_mm3": 24326.198458139672,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_yoke~0.stl",
+    "cad/vendor/meshes/rx_yoke~1.stl",
+    "cad/vendor/meshes/rx_yoke~2.stl",
+    "cad/vendor/meshes/rx_yoke~3.stl",
+    "cad/vendor/meshes/rx_yoke~4.stl",
+    "cad/vendor/meshes/rx_yoke~5.stl",
+    "cad/vendor/meshes/rx_yoke~6.stl",
+    "cad/vendor/meshes/rx_yoke~7.stl",
+    "cad/vendor/meshes/rx_yoke~8.stl",
+    "cad/vendor/meshes/rx_yoke~9.stl",
+    "cad/vendor/meshes/rx_yoke~10.stl",
+    "cad/vendor/meshes/rx_yoke~11.stl",
+    "cad/vendor/meshes/rx_yoke~12.stl",
+    "cad/vendor/meshes/rx_yoke~13.stl",
+    "cad/vendor/meshes/rx_yoke~14.stl"
+   ],
+   "center": [
+    7.100000000000001,
+    -7.63550695289438,
+    359.13392843272845
+   ],
+   "size": [
+    96.2,
+    62.260586094211234,
+    38.485517553218926
+   ]
+  },
+  {
+   "name": "head_frame",
+   "link": "head_roll",
+   "mesh": "cad/vendor/meshes/rx_head_frame.stl",
+   "volume_mm3": 40393.67936541953,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_head_frame~0.stl",
+    "cad/vendor/meshes/rx_head_frame~1.stl",
+    "cad/vendor/meshes/rx_head_frame~2.stl",
+    "cad/vendor/meshes/rx_head_frame~3.stl",
+    "cad/vendor/meshes/rx_head_frame~4.stl",
+    "cad/vendor/meshes/rx_head_frame~5.stl",
+    "cad/vendor/meshes/rx_head_frame~6.stl",
+    "cad/vendor/meshes/rx_head_frame~7.stl"
+   ],
+   "center": [
+    35.56249999999998,
+    0.0,
+    401.97341965611895
+   ],
+   "size": [
+    179.9530000000001,
+    130.7437616771661,
+    61.249499999999955
+   ]
+  },
+  {
+   "name": "head_arm_rear",
+   "link": "head_roll",
+   "mesh": "cad/vendor/meshes/rx_head_arm_rear.stl",
+   "volume_mm3": 6244.24275561445,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_head_arm_rear~0.stl"
+   ],
+   "center": [
+    4.2,
+    0.0,
+    379.85661703521
+   ],
+   "size": [
+    6.400000000000006,
+    26.0,
+    44.930894758182035
+   ]
+  },
+  {
+   "name": "head_arm_front",
+   "link": "head_roll",
+   "mesh": "cad/vendor/meshes/rx_head_arm_front.stl",
+   "volume_mm3": 5697.901795479674,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_head_arm_front~0.stl"
+   ],
+   "center": [
+    54.2,
+    0.0,
+    381.10661703521
+   ],
+   "size": [
+    8.000000000000014,
+    21.0,
+    42.430894758182035
+   ]
+  },
+  {
+   "name": "jaw_support",
+   "link": "head_roll",
+   "mesh": "cad/vendor/meshes/rx_jaw_support.stl",
+   "volume_mm3": 3499.457898380655,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_jaw_support~0.stl",
+    "cad/vendor/meshes/rx_jaw_support~1.stl"
+   ],
+   "center": [
+    26.0,
+    -55.6,
+    386.90661703521
+   ],
+   "size": [
+    16.0,
+    12.799999999999997,
+    30.830894758182012
+   ]
+  },
+  {
+   "name": "head_shell",
+   "link": "head_roll",
+   "mesh": "cad/vendor/meshes/rx_head_shell.stl",
+   "volume_mm3": 69726.90387362643,
+   "material": "white",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_head_shell~0.stl"
+   ],
+   "center": [
+    35.56249999994789,
+    -8.526512829121202e-14,
+    389.133669656072
+   ],
+   "size": [
+    183.75300000010432,
+    134.57359210393224,
+    90.729000000094
+   ]
+  },
+  {
+   "name": "head_face",
+   "link": "head_roll",
+   "mesh": "cad/vendor/meshes/rx_head_face.stl",
+   "volume_mm3": 15924.58999259427,
+   "material": "white",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_head_face~0.stl"
+   ],
+   "center": [
+    94.39056325386044,
+    0.0,
+    395.23366965611143
+   ],
+   "size": [
+    62.49687349227929,
+    130.9453307333161,
+    74.92900000001487
+   ]
+  },
+  {
+   "name": "head_lip",
+   "link": "head_roll",
+   "mesh": "cad/vendor/meshes/rx_head_lip.stl",
+   "volume_mm3": 28295.313101707565,
+   "material": "orange",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_head_lip~0.stl"
+   ],
+   "center": [
+    72.25336331794557,
+    2.740810767663916,
+    368.71964465609415
+   ],
+   "size": [
+    110.37127336411841,
+    140.05521363926024,
+    49.90095000004965
+   ]
+  },
+  {
+   "name": "head_jaw",
+   "link": "mouth",
+   "mesh": "cad/vendor/meshes/rx_head_jaw.stl",
+   "volume_mm3": 66531.67709452473,
+   "material": "orange",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_head_jaw~0.stl"
+   ],
+   "center": [
+    48.51444786356153,
+    -1.8302301896255813e-09,
+    369.94420969754765
+   ],
+   "size": [
+    164.24910427288071,
+    141.9037404558485,
+    58.75066863270922
+   ]
+  },
+  {
+   "name": "jaw_hub_left",
+   "link": "mouth",
+   "mesh": "cad/vendor/meshes/rx_jaw_hub_left.stl",
+   "volume_mm3": 3088.447970499197,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_jaw_hub_left~0.stl"
+   ],
+   "center": [
+    10.477261856685026,
+    61.87890752531352,
+    378.2800722906025
+   ],
+   "size": [
+    86.94023378534517,
+    11.566417880495926,
+    41.02180526899963
+   ]
+  },
+  {
+   "name": "jaw_hub_right",
+   "link": "mouth",
+   "mesh": "cad/vendor/meshes/rx_jaw_hub_right.stl",
+   "volume_mm3": 3215.208954034547,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_jaw_hub_right~0.stl"
+   ],
+   "center": [
+    10.477261856684976,
+    -61.87890752531082,
+    378.28007229060586
+   ],
+   "size": [
+    86.94023378534504,
+    11.566417880501625,
+    41.021805269001504
+   ]
+  },
+  {
+   "name": "head_eye",
+   "link": "head_roll",
+   "mesh": "cad/vendor/meshes/rx_head_eye.stl",
+   "volume_mm3": 4587.227929065675,
+   "material": "red",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_head_eye~0.stl"
+   ],
+   "center": [
+    105.71052110745335,
+    0.0,
+    388.445169656119
+   ],
+   "size": [
+    3.5,
+    48.0,
+    48.0
+   ]
+  },
+  {
+   "name": "torso_spine",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_spine.stl",
+   "volume_mm3": 31684.34246900001,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_spine~0.stl"
+   ],
+   "center": [
+    -14.749999953058357,
+    0.0,
+    186.6708372477908
+   ],
+   "size": [
+    54.631548265201786,
+    89.00000000000001,
+    30.0
+   ]
+  },
+  {
+   "name": "torso_deck",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_deck.stl",
+   "volume_mm3": 19702.787038996277,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_deck~0.stl"
+   ],
+   "center": [
+    1.8171129571703766,
+    0.0,
+    208.1708372477908
+   ],
+   "size": [
+    87.76577408565925,
+    92.40000000000002,
+    13.0
+   ]
+  },
+  {
+   "name": "torso_neck_arm_left",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_neck_arm_left.stl",
+   "volume_mm3": 9252.685119105698,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_neck_arm_left~0.stl"
+   ],
+   "center": [
+    26.000000000065562,
+    32.5250000000015,
+    228.33541862389535
+   ],
+   "size": [
+    31.999999999868876,
+    23.94999999999701,
+    47.3291627522093
+   ]
+  },
+  {
+   "name": "torso_neck_arm_right",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_neck_arm_right.stl",
+   "volume_mm3": 9252.685116034807,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_neck_arm_right~0.stl"
+   ],
+   "center": [
+    26.000000000065562,
+    -32.5250000000015,
+    228.3354186238954
+   ],
+   "size": [
+    31.999999999868876,
+    23.949999999997008,
+    47.32916275220916
+   ]
+  },
+  {
+   "name": "torso_deck_brace",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_deck_brace.stl",
+   "volume_mm3": 11143.975365958993,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_deck_brace~0.stl"
+   ],
+   "center": [
+    25.28288708977127,
+    0.0,
+    189.6708372477908
+   ],
+   "size": [
+    25.434225820457463,
+    66.4,
+    24.0
+   ]
+  },
+  {
+   "name": "torso_carrier",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_carrier.stl",
+   "volume_mm3": 9697.747969241922,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_carrier~0.stl"
+   ],
+   "center": [
+    -20.25,
+    0.0,
+    212.57083724779076
+   ],
+   "size": [
+    59.5,
+    68.0,
+    15.800000000000068
+   ]
+  },
+  {
+   "name": "torso_cradle",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_cradle.stl",
+   "volume_mm3": 27947.17105731205,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_cradle~0.stl"
+   ],
+   "center": [
+    -64.16577408565925,
+    0.0,
+    176.6708372477908
+   ],
+   "size": [
+    44.2,
+    74.36072577086523,
+    64.80000000000001
+   ]
+  },
+  {
+   "name": "torso_cell_holder_bottom",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_cell_holder_bottom.stl",
+   "volume_mm3": 5055.9301174334405,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_cell_holder_bottom~0.stl"
+   ],
+   "center": [
+    -65.66577408565925,
+    0.0,
+    151.97083724779077
+   ],
+   "size": [
+    40.599999999999994,
+    40.60000000000001,
+    8.599999999999994
+   ]
+  },
+  {
+   "name": "torso_cell_holder_top",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_cell_holder_top.stl",
+   "volume_mm3": 5055.930117433435,
+   "material": "bracket",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_cell_holder_top~0.stl"
+   ],
+   "center": [
+    -65.66577408565925,
+    0.0,
+    211.77083724779078
+   ],
+   "size": [
+    40.599999999999994,
+    40.60000000000001,
+    8.599999999999994
+   ]
+  },
+  {
+   "name": "torso_body_left",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_body_left.stl",
+   "volume_mm3": 31830.49223701556,
+   "material": "white",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_body_left~0.stl"
+   ],
+   "center": [
+    -22.98288704282963,
+    24.250000000000007,
+    210.28162368541766
+   ],
+   "size": [
+    141.96577408565926,
+    48.500000000000014,
+    62.378427124746224
+   ]
+  },
+  {
+   "name": "torso_body_right",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_body_right.stl",
+   "volume_mm3": 30697.508154760064,
+   "material": "white",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_body_right~0.stl"
+   ],
+   "center": [
+    -22.982887042829624,
+    -24.250000000000007,
+    210.28162368541766
+   ],
+   "size": [
+    141.96577408565923,
+    48.500000000000014,
+    62.378427124746224
+   ]
+  },
+  {
+   "name": "torso_body_key",
+   "link": "trunk",
+   "mesh": "cad/vendor/meshes/rx_torso_body_key.stl",
+   "volume_mm3": 699.7951481181858,
+   "material": "white",
+   "check_meshes": [
+    "cad/vendor/meshes/rx_torso_body_key~0.stl"
+   ],
+   "center": [
+    -73.48288704282963,
+    -2.220446049250313e-16,
+    210.98162368541767
+   ],
+   "size": [
+    37.765774085659274,
+    4.600000000000001,
+    57.7784271247462
+   ]
+  }
+ ],
+ "backpack": {
+  "battery": [
+   220.0,
+   [
+    0.040600000000000004,
+    0.040600000000000004,
+    0.051200000000000016
+   ],
+   0.0,
+   [
+    -0.06566577408565925,
+    0.0,
+    0.1818708372477908
+   ]
+  ],
+  "compute": [
+   33.0,
+   [
+    0.0576,
+    0.066,
+    0.021099999999999994
+   ],
+   0.0,
+   [
+    -0.0218,
+    0.0005,
+    0.2259208372477908
+   ]
+  ]
+ },
+ "trunk_extra_g": 30.0,
+ "torso_screws": [
+  {
+   "name": "left yaw top side (+15.0,-4.5)",
+   "head": [
+    4.5000000000000036,
+    10.000000000000002,
+    207.1708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 24.3,
+   "joins": "carrier + deck + yaw servo -> spine"
+  },
+  {
+   "name": "left yaw bottom side (+15.0,-4.5)",
+   "head": [
+    4.5000000000000036,
+    10.000000000000002,
+    171.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.5,
+   "joins": "yaw servo -> spine"
+  },
+  {
+   "name": "left yaw top side (+15.0,+12.5)",
+   "head": [
+    -12.499999999999996,
+    9.999999999999996,
+    204.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 21.8,
+   "joins": "deck + yaw servo -> spine"
+  },
+  {
+   "name": "left yaw bottom side (+15.0,+12.5)",
+   "head": [
+    -12.499999999999996,
+    9.999999999999996,
+    171.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.5,
+   "joins": "yaw servo -> spine"
+  },
+  {
+   "name": "left yaw top ear (-8.5,+35.8)",
+   "head": [
+    -35.8,
+    33.49999999999999,
+    204.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 13.3,
+   "joins": "deck + yaw servo -> spine"
+  },
+  {
+   "name": "left yaw bottom ear (-8.5,+35.8)",
+   "head": [
+    -35.8,
+    33.49999999999999,
+    171.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.0,
+   "joins": "yaw servo -> spine"
+  },
+  {
+   "name": "left yaw top ear (+8.5,+35.8)",
+   "head": [
+    -35.8,
+    16.499999999999993,
+    207.1708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 15.8,
+   "joins": "carrier + deck + yaw servo -> spine"
+  },
+  {
+   "name": "left yaw bottom ear (+8.5,+35.8)",
+   "head": [
+    -35.8,
+    16.499999999999993,
+    171.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.0,
+   "joins": "yaw servo -> spine"
+  },
+  {
+   "name": "right yaw top side (-15.0,-4.5)",
+   "head": [
+    4.4999999999999964,
+    -9.999999999999998,
+    207.1708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 24.3,
+   "joins": "carrier + deck + yaw servo -> spine"
+  },
+  {
+   "name": "right yaw bottom side (-15.0,-4.5)",
+   "head": [
+    4.4999999999999964,
+    -9.999999999999998,
+    171.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.5,
+   "joins": "yaw servo -> spine"
+  },
+  {
+   "name": "right yaw top side (-15.0,+12.5)",
+   "head": [
+    -12.500000000000004,
+    -10.000000000000004,
+    204.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 21.8,
+   "joins": "deck + yaw servo -> spine"
+  },
+  {
+   "name": "right yaw bottom side (-15.0,+12.5)",
+   "head": [
+    -12.500000000000004,
+    -10.000000000000004,
+    171.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.5,
+   "joins": "yaw servo -> spine"
+  },
+  {
+   "name": "right yaw top ear (-8.5,+35.8)",
+   "head": [
+    -35.8,
+    -16.500000000000007,
+    207.1708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 15.8,
+   "joins": "carrier + deck + yaw servo -> spine"
+  },
+  {
+   "name": "right yaw bottom ear (-8.5,+35.8)",
+   "head": [
+    -35.8,
+    -16.500000000000007,
+    171.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.0,
+   "joins": "yaw servo -> spine"
+  },
+  {
+   "name": "right yaw top ear (+8.5,+35.8)",
+   "head": [
+    -35.8,
+    -33.50000000000001,
+    204.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 13.3,
+   "joins": "deck + yaw servo -> spine"
+  },
+  {
+   "name": "right yaw bottom ear (+8.5,+35.8)",
+   "head": [
+    -35.8,
+    -33.50000000000001,
+    171.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.0,
+   "joins": "yaw servo -> spine"
+  },
+  {
+   "name": "deck -> web x=6",
+   "head": [
+    6.165774179542536,
+    0.0,
+    204.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 9.0,
+   "joins": "deck -> spine"
+  },
+  {
+   "name": "deck -> web x=-4",
+   "head": [
+    -4.0,
+    0.0,
+    204.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 9.0,
+   "joins": "deck -> spine"
+  },
+  {
+   "name": "HAT -> carrier post (-46, +29)",
+   "head": [
+    -46.0,
+    29.0,
+    222.0708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 7.6,
+   "joins": "hat -> carrier"
+  },
+  {
+   "name": "HAT -> carrier post (-46, -29)",
+   "head": [
+    -46.0,
+    -29.0,
+    222.0708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 7.6,
+   "joins": "hat -> carrier"
+  },
+  {
+   "name": "HAT -> carrier post (+3, +29)",
+   "head": [
+    3.0,
+    29.0,
+    222.0708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 7.6,
+   "joins": "hat -> carrier"
+  },
+  {
+   "name": "GY-521 -> carrier (-19, +10)",
+   "head": [
+    -18.75,
+    10.3,
+    211.77083724779078
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 8.0,
+   "joins": "imu -> carrier"
+  },
+  {
+   "name": "GY-521 -> carrier (-3, +10)",
+   "head": [
+    -3.25,
+    10.3,
+    211.77083724779078
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "length": 8.0,
+   "joins": "imu -> carrier"
+  },
+  {
+   "name": "cradle -> block, nut y=-26 z=180",
+   "head": [
+    -45.06577408565925,
+    -26.0,
+    179.5
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "length": 10.5,
+   "joins": "cradle -> spine, nut"
+  },
+  {
+   "name": "cradle -> block, nut y=+26 z=180",
+   "head": [
+    -45.06577408565925,
+    26.0,
+    179.5
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "length": 10.5,
+   "joins": "cradle -> spine, nut"
+  },
+  {
+   "name": "cradle -> block, nut y=-26 z=187",
+   "head": [
+    -45.06577408565925,
+    -26.0,
+    187.0
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "length": 10.5,
+   "joins": "cradle -> spine, nut"
+  },
+  {
+   "name": "cradle -> block, nut y=+26 z=187",
+   "head": [
+    -45.06577408565925,
+    26.0,
+    187.0
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "length": 10.5,
+   "joins": "cradle -> spine, nut"
+  },
+  {
+   "name": "cradle -> web z=181",
+   "head": [
+    -45.06577408565925,
+    0.0,
+    181.0
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "length": 9.0,
+   "joins": "cradle -> spine"
+  },
+  {
+   "name": "cradle -> web z=199",
+   "head": [
+    -45.06577408565925,
+    0.0,
+    199.0
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "length": 9.0,
+   "joins": "cradle -> spine"
+  },
+  {
+   "name": "neck arm left -> deck, nut x=18",
+   "head": [
+    18.0,
+    25.0,
+    198.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.8,
+   "joins": "neck arm -> deck, nut"
+  },
+  {
+   "name": "neck arm left -> deck, nut x=34",
+   "head": [
+    34.0,
+    25.0,
+    198.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.8,
+   "joins": "neck arm -> deck, nut"
+  },
+  {
+   "name": "neck arm left -> deck, nut x=26",
+   "head": [
+    26.0,
+    39.0,
+    201.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 7.8,
+   "joins": "neck arm -> deck, nut"
+  },
+  {
+   "name": "neck arm right -> deck, nut x=18",
+   "head": [
+    18.0,
+    -25.0,
+    198.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.8,
+   "joins": "neck arm -> deck, nut"
+  },
+  {
+   "name": "neck arm right -> deck, nut x=34",
+   "head": [
+    34.0,
+    -25.0,
+    198.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 10.8,
+   "joins": "neck arm -> deck, nut"
+  },
+  {
+   "name": "neck arm right -> deck, nut x=26",
+   "head": [
+    26.0,
+    -39.0,
+    201.6708372477908
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "length": 7.8,
+   "joins": "neck arm -> deck, nut"
+  },
+  {
+   "name": "deck brace -> web z=182",
+   "head": [
+    15.365774179542537,
+    0.0,
+    181.6708372477908
+   ],
+   "dir": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "length": 8.8,
+   "joins": "brace -> spine"
+  },
+  {
+   "name": "deck brace -> web z=192",
+   "head": [
+    15.365774179542537,
+    0.0,
+    191.6708372477908
+   ],
+   "dir": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "length": 8.8,
+   "joins": "brace -> spine"
+  },
+  {
+   "name": "body left -> deck lug x=-30",
+   "head": [
+    -30.0,
+    48.50000000000001,
+    209.6708372477908
+   ],
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "length": 8.3,
+   "joins": "body -> deck"
+  },
+  {
+   "name": "body left -> deck lug x=+0",
+   "head": [
+    0.0,
+    48.50000000000001,
+    209.6708372477908
+   ],
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "length": 8.3,
+   "joins": "body -> deck"
+  },
+  {
+   "name": "body left -> cradle boss",
+   "head": [
+    -66.0,
+    37.305904040572756,
+    204.0708372477908
+   ],
+   "dir": [
+    0.4374212545542532,
+    -0.8992567186650224,
+    -0.0
+   ],
+   "length": 8.3,
+   "joins": "body -> cradle"
+  },
+  {
+   "name": "body right -> deck lug x=-30",
+   "head": [
+    -30.0,
+    -48.50000000000001,
+    209.6708372477908
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "length": 8.3,
+   "joins": "body -> deck"
+  },
+  {
+   "name": "body right -> deck lug x=+0",
+   "head": [
+    0.0,
+    -48.50000000000001,
+    209.6708372477908
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "length": 8.3,
+   "joins": "body -> deck"
+  },
+  {
+   "name": "body right -> cradle boss",
+   "head": [
+    -66.0,
+    -37.305904040572756,
+    204.0708372477908
+   ],
+   "dir": [
+    0.4374212545542532,
+    0.8992567186650224,
+    0.0
+   ],
+   "length": 8.3,
+   "joins": "body -> cradle"
+  },
+  {
+   "name": "body left -> deck front boss",
+   "head": [
+    48.0,
+    7.0,
+    208.6708372477908
+   ],
+   "dir": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "length": 8.3,
+   "joins": "body -> deck"
+  },
+  {
+   "name": "body right -> deck front boss",
+   "head": [
+    48.0,
+    -7.0,
+    208.6708372477908
+   ],
+   "dir": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "length": 8.3,
+   "joins": "body -> deck"
+  },
+  {
+   "name": "body halves screw (x=-87, z=225)",
+   "head": [
+    -87.25418579535844,
+    -16.0,
+    225.0
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "length": 24.0,
+   "joins": "body_right -> body_left"
+  },
+  {
+   "name": "body halves screw (x=42, z=190)",
+   "head": [
+    42.5,
+    -16.0,
+    189.88162368541768
+   ],
+   "dir": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "length": 24.0,
+   "joins": "body_right -> body_left"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "units": "RX-28 counts: 0..1023 over 300 deg, 512 = CAD pose; p = zero + direction * q / (300/1023 deg)",
+ "assignment_status": "built 2026-10-28: left hip pitch 51 (23 no reply at any baud; 31 retired, worn pot); no spare",
+ "joints": {
+  "left_hip_yaw": {
+   "servo_id": 43,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 461,
+   "ccw_limit": 597,
+   "range_deg": [
+    -15.0,
+    25.0
+   ],
+   "case_on": "trunk"
+  },
+  "left_hip_roll": {
+   "servo_id": 12,
+   "direction": 1,
+   "zero": 520,
+   "calibrated": "2026-11-06: zero 512 -> 520 (left_hip_roll): the sim stance has the feet 36 mm apart inside (137 outside); the robot measured 24 / 125 hanging; after the hip-roll play fix and with the firmware stance derived from these zeros, 34.5 mm hanging",
+   "cw_limit": 437,
+   "ccw_limit": 587,
+   "range_deg": [
+    -22.0,
+    22.0
+   ],
+   "case_on": "left_hip_yaw"
+  },
+  "left_hip_pitch": {
+   "servo_id": 51,
+   "direction": -1,
+   "zero": 512,
+   "cw_limit": 18,
+   "ccw_limit": 665,
+   "range_deg": [
+    -45.0,
+    145.0
+   ],
+   "case_on": "left_hip_pitch"
+  },
+  "left_knee": {
+   "servo_id": 11,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 103,
+   "ccw_limit": 921,
+   "range_deg": [
+    -120.0,
+    120.0
+   ],
+   "case_on": "left_hip_pitch"
+  },
+  "left_ankle": {
+   "servo_id": 33,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 206,
+   "ccw_limit": 818,
+   "range_deg": [
+    -90.0,
+    90.0
+   ],
+   "case_on": "left_knee"
+  },
+  "right_hip_yaw": {
+   "servo_id": 22,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 427,
+   "ccw_limit": 563,
+   "range_deg": [
+    -25.0,
+    15.0
+   ],
+   "case_on": "trunk"
+  },
+  "right_hip_roll": {
+   "servo_id": 61,
+   "direction": 1,
+   "zero": 504,
+   "calibrated": "2026-11-06: zero 512 -> 504 (right_hip_roll): the sim stance has the feet 36 mm apart inside (137 outside); the robot measured 24 / 125 hanging; after the hip-roll play fix and with the firmware stance derived from these zeros, 34.5 mm hanging",
+   "cw_limit": 437,
+   "ccw_limit": 587,
+   "range_deg": [
+    -22.0,
+    22.0
+   ],
+   "case_on": "right_hip_yaw"
+  },
+  "right_hip_pitch": {
+   "servo_id": 41,
+   "direction": -1,
+   "zero": 512,
+   "cw_limit": 359,
+   "ccw_limit": 1006,
+   "range_deg": [
+    -145.0,
+    45.0
+   ],
+   "case_on": "right_hip_pitch"
+  },
+  "right_knee": {
+   "servo_id": 52,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 103,
+   "ccw_limit": 921,
+   "range_deg": [
+    -120.0,
+    120.0
+   ],
+   "case_on": "right_hip_pitch"
+  },
+  "right_ankle": {
+   "servo_id": 53,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 206,
+   "ccw_limit": 818,
+   "range_deg": [
+    -90.0,
+    90.0
+   ],
+   "case_on": "right_knee"
+  },
+  "neck_pitch": {
+   "servo_id": 71,
+   "direction": -1,
+   "zero": 546,
+   "cw_limit": 342,
+   "ccw_limit": 693,
+   "range_deg": [
+    -75.0,
+    60.0
+   ],
+   "case_on": "neck_pitch",
+   "calibrated": "2026-10-29: zero 512 -> 546 (34 counts = 10 deg): a side photo in Stance showed the neck link 10 deg back, the sim 20 deg",
+   "limited": "2026-11-10: ccw 801 -> 693 (by hand, not servo_map.py): tilted back to 710 the neck hits the board's USB / ESP32 switch and flips it to USB mode (servo bus cut: servos freeze holding, no limp); 17 counts (5 deg) short of it. The firmware writes this to the servo's CCW angle limit at boot"
+  },
+  "head_pitch": {
+   "servo_id": 63,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 206,
+   "ccw_limit": 818,
+   "range_deg": [
+    -90.0,
+    90.0
+   ],
+   "case_on": "neck_pitch"
+  },
+  "head_yaw": {
+   "servo_id": 62,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 1,
+   "ccw_limit": 1023,
+   "range_deg": [
+    -150.0,
+    150.0
+   ],
+   "case_on": "head_yaw"
+  },
+  "head_roll": {
+   "servo_id": 21,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 427,
+   "ccw_limit": 597,
+   "range_deg": [
+    -25.0,
+    25.0
+   ],
+   "case_on": "head_yaw"
+  },
+  "mouth": {
+   "servo_id": 32,
+   "direction": 1,
+   "zero": 512,
+   "cw_limit": 376,
+   "ccw_limit": 648,
+   "range_deg": [
+    -40.0,
+    40.0
+   ],
+   "case_on": "head_roll"
+  }
+ }
+}

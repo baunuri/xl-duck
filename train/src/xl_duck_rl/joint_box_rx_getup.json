@@ -1,0 +1,66 @@
+{
+ "units": "deg, joint angle (0 = CAD pose)",
+ "margin_deg": 5.0,
+ "box": {
+  "left_hip_yaw": [
+   0.0,
+   5.0
+  ],
+  "left_hip_roll": [
+   -9.0,
+   -8.0
+  ],
+  "left_hip_pitch": [
+   -26.6,
+   83.0
+  ],
+  "left_knee": [
+   -76.0,
+   41.5
+  ],
+  "left_ankle": [
+   -83.0,
+   42.8
+  ],
+  "right_hip_yaw": [
+   -5.0,
+   -0.0
+  ],
+  "right_hip_roll": [
+   8.0,
+   9.0
+  ],
+  "right_hip_pitch": [
+   -83.0,
+   26.6
+  ],
+  "right_knee": [
+   -41.5,
+   76.0
+  ],
+  "right_ankle": [
+   -42.8,
+   83.0
+  ],
+  "neck_pitch": [
+   -35.0,
+   40.0
+  ],
+  "head_pitch": [
+   -16.2,
+   59.4
+  ],
+  "head_yaw": [
+   -122.1,
+   112.5
+  ],
+  "head_roll": [
+   -4.0,
+   0.0
+  ],
+  "mouth": [
+   0.0,
+   0.0
+  ]
+ }
+}

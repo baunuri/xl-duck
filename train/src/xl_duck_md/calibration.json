@@ -1,0 +1,36 @@
+{
+ "stand_z": 0.1579,
+ "sit_z": 0.0822,
+ "sit_joints": {
+  "left_hip_yaw": 0.0,
+  "left_hip_roll": 0.0,
+  "left_hip_pitch": 0.2933,
+  "left_knee": 1.5708,
+  "left_ankle": 0.0,
+  "neck_pitch": -0.3491,
+  "head_pitch": 0.3491,
+  "head_yaw": 0.0,
+  "head_roll": 0.0,
+  "right_hip_yaw": 0.0,
+  "right_hip_roll": 0.0,
+  "right_hip_pitch": -0.2933,
+  "right_knee": -1.5708,
+  "right_ankle": 0.0
+ },
+ "joint_order": [
+  "left_hip_yaw",
+  "left_hip_roll",
+  "left_hip_pitch",
+  "left_knee",
+  "left_ankle",
+  "neck_pitch",
+  "head_pitch",
+  "head_yaw",
+  "head_roll",
+  "right_hip_yaw",
+  "right_hip_roll",
+  "right_hip_pitch",
+  "right_knee",
+  "right_ankle"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "xl-duck-playground",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mujoco/mujoco": "3.16.0",
+    "onnxruntime-web": "1.22.0",
+    "three": "0.170.0"
+  }
+}

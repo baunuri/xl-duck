@@ -1,0 +1,393 @@
+# run 1 (all joints; the right foot touched the fixture)
+  ID 43 left_hip_yaw     c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.65 deg, delay 38 ms, load -513..533
+      trunk motion (IMU, 800 samples): gyro RMS [ 7. 31.  8.] mrad/s, acc spread [11. 11. 14.] mg
+  ID 43 left_hip_yaw     s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.93 deg, delay 32 ms, load -789..848
+      trunk motion (IMU, 800 samples): gyro RMS [16. 48. 27.] mrad/s, acc spread [22. 27. 29.] mg
+  ID 43 left_hip_yaw     w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.08 deg, delay 82 ms, load 0..187
+      trunk motion (IMU, 800 samples): gyro RMS [2. 6. 3.] mrad/s, acc spread [3. 4. 3.] mg
+  ID 43 left_hip_yaw     c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.73 deg, delay 42 ms, load -336..422
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 14.  7.] mrad/s, acc spread [6. 7. 6.] mg
+  ID 43 left_hip_yaw     s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.90 deg, delay 35 ms, load -1018..978
+      trunk motion (IMU, 800 samples): gyro RMS [15. 36. 23.] mrad/s, acc spread [19. 32. 18.] mg
+  ID 43 left_hip_yaw     w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.08 deg, delay 80 ms, load 5..181
+      trunk motion (IMU, 800 samples): gyro RMS [2. 5. 4.] mrad/s, acc spread [3. 4. 3.] mg
+  ID 43 left_hip_yaw     c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.40 deg, delay 32 ms, load -432..493
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 12.  7.] mrad/s, acc spread [6. 6. 5.] mg
+  ID 43 left_hip_yaw     s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.74 deg, delay 32 ms, load -376..1023
+      trunk motion (IMU, 800 samples): gyro RMS [16. 39. 23.] mrad/s, acc spread [21. 30. 25.] mg
+  ID 43 left_hip_yaw     w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.65 deg, delay 72 ms, load -5..175
+      trunk motion (IMU, 800 samples): gyro RMS [3. 6. 4.] mrad/s, acc spread [5. 5. 4.] mg
+  ID 12 left_hip_roll    c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.34 deg, delay 28 ms, load -681..518
+      trunk motion (IMU, 800 samples): gyro RMS [27. 25. 31.] mrad/s, acc spread [49. 52. 27.] mg
+  ID 12 left_hip_roll    s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.78 deg, delay 35 ms, load -435..488
+      trunk motion (IMU, 800 samples): gyro RMS [43. 36. 55.] mrad/s, acc spread [67. 86. 36.] mg
+  ID 12 left_hip_roll    w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.76 deg, delay 98 ms, load -160..111
+      trunk motion (IMU, 800 samples): gyro RMS [7. 6. 6.] mrad/s, acc spread [8. 9. 6.] mg
+  ID 12 left_hip_roll    c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.87 deg, delay 42 ms, load -388..536
+      trunk motion (IMU, 800 samples): gyro RMS [14. 14. 16.] mrad/s, acc spread [21. 24. 15.] mg
+  ID 12 left_hip_roll    s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.81 deg, delay 38 ms, load -517..527
+      trunk motion (IMU, 800 samples): gyro RMS [38. 30. 54.] mrad/s, acc spread [67. 77. 30.] mg
+  ID 12 left_hip_roll    w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.85 deg, delay 120 ms, load -96..85
+      trunk motion (IMU, 800 samples): gyro RMS [5. 5. 5.] mrad/s, acc spread [5. 7. 6.] mg
+  ID 12 left_hip_roll    c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.52 deg, delay 32 ms, load -452..521
+      trunk motion (IMU, 800 samples): gyro RMS [16. 14. 17.] mrad/s, acc spread [22. 25. 16.] mg
+  ID 12 left_hip_roll    s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.81 deg, delay 38 ms, load -362..995
+      trunk motion (IMU, 800 samples): gyro RMS [41. 30. 54.] mrad/s, acc spread [65. 75. 33.] mg
+  ID 12 left_hip_roll    w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.43 deg, delay 48 ms, load -85..130
+      trunk motion (IMU, 800 samples): gyro RMS [5. 6. 6.] mrad/s, acc spread [6. 8. 6.] mg
+  ID 51 left_hip_pitch   c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.52 deg, delay 28 ms, load -669..322
+      trunk motion (IMU, 800 samples): gyro RMS [ 9. 37. 12.] mrad/s, acc spread [13. 12. 15.] mg
+  ID 51 left_hip_pitch   s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.10 deg, delay 35 ms, load -943..859
+      trunk motion (IMU, 800 samples): gyro RMS [25. 99. 31.] mrad/s, acc spread [48. 39. 55.] mg
+  ID 51 left_hip_pitch   w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.34 deg, delay 35 ms, load -213..5
+      trunk motion (IMU, 800 samples): gyro RMS [ 4. 18. 10.] mrad/s, acc spread [10.  9. 19.] mg
+  ID 51 left_hip_pitch   c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.13 deg, delay 42 ms, load -493..326
+      trunk motion (IMU, 800 samples): gyro RMS [ 6. 25.  7.] mrad/s, acc spread [7. 6. 8.] mg
+  ID 51 left_hip_pitch   s sl 32 mg2: 3200 samples @400 Hz, 0 late, 1 missed reads, tracking RMS 2.29 deg, delay 38 ms, load -989..410
+      trunk motion (IMU, 800 samples): gyro RMS [18. 82. 26.] mrad/s, acc spread [37. 25. 44.] mg
+  ID 51 left_hip_pitch   w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.76 deg, delay 80 ms, load -181..-11
+      trunk motion (IMU, 800 samples): gyro RMS [ 3. 13.  6.] mrad/s, acc spread [ 6.  6. 13.] mg
+  ID 51 left_hip_pitch   c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.77 deg, delay 35 ms, load -509..377
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 23.  6.] mrad/s, acc spread [7. 6. 8.] mg
+  ID 51 left_hip_pitch   s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.04 deg, delay 38 ms, load -1001..607
+      trunk motion (IMU, 800 samples): gyro RMS [18. 87. 28.] mrad/s, acc spread [41. 31. 45.] mg
+  ID 51 left_hip_pitch   w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.21 deg, delay 75 ms, load -187..-17
+      trunk motion (IMU, 800 samples): gyro RMS [ 3. 13.  6.] mrad/s, acc spread [ 7.  6. 13.] mg
+  ID 11 left_knee        c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.60 deg, delay 38 ms, load -350..475
+      trunk motion (IMU, 800 samples): gyro RMS [ 6. 23. 10.] mrad/s, acc spread [ 8. 10. 10.] mg
+  ID 11 left_knee        s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.80 deg, delay 30 ms, load -756..559
+      trunk motion (IMU, 800 samples): gyro RMS [12. 49. 17.] mrad/s, acc spread [17. 17. 20.] mg
+  ID 11 left_knee        w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.00 deg, delay 130 ms, load -85..123
+      trunk motion (IMU, 800 samples): gyro RMS [3. 8. 4.] mrad/s, acc spread [4. 5. 5.] mg
+  ID 11 left_knee        c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.72 deg, delay 42 ms, load -284..400
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 17.  7.] mrad/s, acc spread [7. 8. 7.] mg
+  ID 11 left_knee        s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.80 deg, delay 32 ms, load -1018..828
+      trunk motion (IMU, 800 samples): gyro RMS [11. 42. 16.] mrad/s, acc spread [15. 17. 19.] mg
+  ID 11 left_knee        w sl 32 mg2: 3200 samples @400 Hz, 0 late, 1 missed reads, tracking RMS 1.01 deg, delay 132 ms, load -59..149
+      trunk motion (IMU, 800 samples): gyro RMS [3. 8. 3.] mrad/s, acc spread [4. 5. 4.] mg
+  ID 11 left_knee        c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.38 deg, delay 35 ms, load -301..475
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 15.  7.] mrad/s, acc spread [8. 9. 8.] mg
+  ID 11 left_knee        s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.67 deg, delay 32 ms, load -392..527
+      trunk motion (IMU, 800 samples): gyro RMS [11. 45. 16.] mrad/s, acc spread [16. 16. 20.] mg
+  ID 11 left_knee        w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.46 deg, delay 55 ms, load -53..123
+      trunk motion (IMU, 800 samples): gyro RMS [3. 9. 4.] mrad/s, acc spread [4. 6. 5.] mg
+  ID 33 left_ankle       c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.52 deg, delay 38 ms, load -501..337
+      trunk motion (IMU, 800 samples): gyro RMS [2. 4. 2.] mrad/s, acc spread [3. 3. 3.] mg
+  ID 33 left_ankle       s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.61 deg, delay 30 ms, load -1018..312
+      trunk motion (IMU, 800 samples): gyro RMS [ 4. 12.  7.] mrad/s, acc spread [5. 6. 7.] mg
+  ID 33 left_ankle       w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.86 deg, delay 110 ms, load -85..79
+      trunk motion (IMU, 800 samples): gyro RMS [2. 2. 2.] mrad/s, acc spread [2. 2. 2.] mg
+  ID 33 left_ankle       c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.71 deg, delay 45 ms, load -339..394
+      trunk motion (IMU, 800 samples): gyro RMS [2. 3. 2.] mrad/s, acc spread [2. 2. 2.] mg
+  ID 33 left_ankle       s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.76 deg, delay 30 ms, load -1018..330
+      trunk motion (IMU, 800 samples): gyro RMS [ 3. 10.  6.] mrad/s, acc spread [5. 5. 6.] mg
+  ID 33 left_ankle       w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.91 deg, delay 115 ms, load -59..91
+      trunk motion (IMU, 800 samples): gyro RMS [1. 2. 1.] mrad/s, acc spread [1. 1. 2.] mg
+  ID 33 left_ankle       c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.38 deg, delay 35 ms, load -432..331
+      trunk motion (IMU, 800 samples): gyro RMS [2. 3. 2.] mrad/s, acc spread [3. 2. 2.] mg
+  ID 33 left_ankle       s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.66 deg, delay 30 ms, load -839..1018
+      trunk motion (IMU, 800 samples): gyro RMS [ 4. 11.  6.] mrad/s, acc spread [6. 5. 6.] mg
+  ID 33 left_ankle       w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.38 deg, delay 32 ms, load -53..69
+      trunk motion (IMU, 800 samples): gyro RMS [1. 2. 1.] mrad/s, acc spread [2. 1. 2.] mg
+  ID 22 right_hip_yaw    c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.53 deg, delay 32 ms, load -456..417
+      trunk motion (IMU, 800 samples): gyro RMS [11. 14.  8.] mrad/s, acc spread [11. 14.  7.] mg
+  ID 22 right_hip_yaw    s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.94 deg, delay 30 ms, load -903..437
+      trunk motion (IMU, 800 samples): gyro RMS [28. 35. 26.] mrad/s, acc spread [25. 38. 18.] mg
+  ID 22 right_hip_yaw    w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.48 deg, delay 32 ms, load -603..-11
+      trunk motion (IMU, 800 samples): gyro RMS [4. 7. 6.] mrad/s, acc spread [ 9. 11.  6.] mg
+  ID 22 right_hip_yaw    c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.99 deg, delay 42 ms, load -450..385
+      trunk motion (IMU, 800 samples): gyro RMS [7. 9. 6.] mrad/s, acc spread [7. 9. 5.] mg
+  ID 22 right_hip_yaw    s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.03 deg, delay 32 ms, load -483..819
+      trunk motion (IMU, 800 samples): gyro RMS [24. 31. 22.] mrad/s, acc spread [24. 31. 15.] mg
+  ID 22 right_hip_yaw    w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.81 deg, delay 65 ms, load -416..0
+      trunk motion (IMU, 800 samples): gyro RMS [4. 5. 4.] mrad/s, acc spread [6. 7. 5.] mg
+  ID 22 right_hip_yaw    c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.61 deg, delay 35 ms, load -518..336
+      trunk motion (IMU, 800 samples): gyro RMS [6. 9. 6.] mrad/s, acc spread [ 8. 10.  5.] mg
+  ID 22 right_hip_yaw    s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.85 deg, delay 32 ms, load -704..871
+      trunk motion (IMU, 800 samples): gyro RMS [26. 33. 21.] mrad/s, acc spread [25. 30. 17.] mg
+  ID 22 right_hip_yaw    w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.33 deg, delay 62 ms, load -379..47
+      trunk motion (IMU, 800 samples): gyro RMS [4. 5. 4.] mrad/s, acc spread [6. 8. 5.] mg
+  ID 61 right_hip_roll   c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.33 deg, delay 30 ms, load -547..554
+      trunk motion (IMU, 800 samples): gyro RMS [27. 19. 25.] mrad/s, acc spread [29. 40. 15.] mg
+  ID 61 right_hip_roll   s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.75 deg, delay 35 ms, load -1023..758
+      trunk motion (IMU, 800 samples): gyro RMS [41. 31. 47.] mrad/s, acc spread [49. 72. 26.] mg
+  ID 61 right_hip_roll   w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.99 deg, delay 138 ms, load -79..123
+      trunk motion (IMU, 800 samples): gyro RMS [7. 6. 5.] mrad/s, acc spread [6. 8. 5.] mg
+  ID 61 right_hip_roll   c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.86 deg, delay 45 ms, load -452..364
+      trunk motion (IMU, 800 samples): gyro RMS [11. 12. 12.] mrad/s, acc spread [12. 16.  8.] mg
+  ID 61 right_hip_roll   s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.75 deg, delay 35 ms, load -592..958
+      trunk motion (IMU, 800 samples): gyro RMS [33. 27. 38.] mrad/s, acc spread [43. 64. 22.] mg
+  ID 61 right_hip_roll   w sl 32 mg2: 3200 samples @400 Hz, 0 late, 1 missed reads, tracking RMS 1.08 deg, delay 150 ms, load -96..123
+      trunk motion (IMU, 800 samples): gyro RMS [4. 4. 4.] mrad/s, acc spread [4. 5. 3.] mg
+  ID 61 right_hip_roll   c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.53 deg, delay 38 ms, load -472..469
+      trunk motion (IMU, 800 samples): gyro RMS [11. 13. 12.] mrad/s, acc spread [13. 18.  8.] mg
+  ID 61 right_hip_roll   s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.74 deg, delay 35 ms, load -995..570
+      trunk motion (IMU, 800 samples): gyro RMS [35. 29. 38.] mrad/s, acc spread [40. 62. 21.] mg
+  ID 61 right_hip_roll   w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.56 deg, delay 78 ms, load -91..117
+      trunk motion (IMU, 800 samples): gyro RMS [4. 5. 4.] mrad/s, acc spread [6. 7. 4.] mg
+  ID 41 right_hip_pitch  c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.08 deg, delay 40 ms, load -553..568
+      trunk motion (IMU, 800 samples): gyro RMS [10. 41. 20.] mrad/s, acc spread [16. 26. 18.] mg
+  ID 41 right_hip_pitch  s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.26 deg, delay 35 ms, load -901..978
+      trunk motion (IMU, 800 samples): gyro RMS [24. 76. 38.] mrad/s, acc spread [25. 46. 37.] mg
+  ID 41 right_hip_pitch  w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.09 deg, delay 38 ms, load -5..224
+      trunk motion (IMU, 800 samples): gyro RMS [ 6. 19. 12.] mrad/s, acc spread [ 9. 15. 12.] mg
+  ID 41 right_hip_pitch  c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.12 deg, delay 45 ms, load -472..594
+      trunk motion (IMU, 800 samples): gyro RMS [ 7. 28. 12.] mrad/s, acc spread [ 9. 14. 12.] mg
+  ID 41 right_hip_pitch  s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.27 deg, delay 35 ms, load -955..446
+      trunk motion (IMU, 800 samples): gyro RMS [19. 67. 30.] mrad/s, acc spread [22. 37. 29.] mg
+  ID 41 right_hip_pitch  w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.55 deg, delay 78 ms, load 0..224
+      trunk motion (IMU, 800 samples): gyro RMS [ 4. 15.  7.] mrad/s, acc spread [5. 8. 8.] mg
+  ID 41 right_hip_pitch  c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.75 deg, delay 35 ms, load -472..585
+      trunk motion (IMU, 800 samples): gyro RMS [ 7. 28. 11.] mrad/s, acc spread [ 9. 14. 11.] mg
+  ID 41 right_hip_pitch  s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.95 deg, delay 35 ms, load -130..1006
+      trunk motion (IMU, 800 samples): gyro RMS [20. 72. 32.] mrad/s, acc spread [24. 41. 34.] mg
+  ID 41 right_hip_pitch  w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.99 deg, delay 78 ms, load 0..181
+      trunk motion (IMU, 800 samples): gyro RMS [ 4. 14.  7.] mrad/s, acc spread [6. 9. 8.] mg
+  ID 52 right_knee       c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.37 deg, delay 28 ms, load -427..443
+      trunk motion (IMU, 800 samples): gyro RMS [10. 19.  8.] mrad/s, acc spread [10. 12.  9.] mg
+  ID 52 right_knee       s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.89 deg, delay 30 ms, load -1018..749
+      trunk motion (IMU, 800 samples): gyro RMS [21. 44. 19.] mrad/s, acc spread [16. 27. 25.] mg
+  ID 52 right_knee       w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.00 deg, delay 110 ms, load -149..85
+      trunk motion (IMU, 800 samples): gyro RMS [5. 9. 5.] mrad/s, acc spread [7. 8. 6.] mg
+  ID 52 right_knee       c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.87 deg, delay 45 ms, load -400..328
+      trunk motion (IMU, 800 samples): gyro RMS [ 6. 12.  5.] mrad/s, acc spread [7. 8. 6.] mg
+  ID 52 right_knee       s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.00 deg, delay 32 ms, load -301..906
+      trunk motion (IMU, 800 samples): gyro RMS [19. 37. 17.] mrad/s, acc spread [13. 23. 23.] mg
+  ID 52 right_knee       w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.25 deg, delay 138 ms, load -123..53
+      trunk motion (IMU, 800 samples): gyro RMS [4. 6. 4.] mrad/s, acc spread [5. 5. 4.] mg
+  ID 52 right_knee       c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.52 deg, delay 35 ms, load -402..414
+      trunk motion (IMU, 800 samples): gyro RMS [ 6. 12.  5.] mrad/s, acc spread [7. 8. 6.] mg
+  ID 52 right_knee       s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.75 deg, delay 30 ms, load -538..920
+      trunk motion (IMU, 800 samples): gyro RMS [20. 40. 18.] mrad/s, acc spread [13. 24. 20.] mg
+  ID 52 right_knee       w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.82 deg, delay 55 ms, load -117..59
+      trunk motion (IMU, 800 samples): gyro RMS [4. 8. 4.] mrad/s, acc spread [6. 6. 4.] mg
+  ID 53 right_ankle      c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.27 deg, delay 28 ms, load -524..467
+      trunk motion (IMU, 800 samples): gyro RMS [2. 4. 2.] mrad/s, acc spread [2. 3. 3.] mg
+  ID 53 right_ankle      s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.60 deg, delay 30 ms, load -1012..613
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 10.  5.] mrad/s, acc spread [5. 6. 5.] mg
+  ID 53 right_ankle      w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.88 deg, delay 108 ms, load -85..79
+      trunk motion (IMU, 800 samples): gyro RMS [2. 2. 2.] mrad/s, acc spread [2. 2. 3.] mg
+  ID 53 right_ankle      c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.71 deg, delay 42 ms, load -305..365
+      trunk motion (IMU, 800 samples): gyro RMS [2. 3. 2.] mrad/s, acc spread [2. 2. 3.] mg
+  ID 53 right_ankle      s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.70 deg, delay 30 ms, load -674..1012
+      trunk motion (IMU, 800 samples): gyro RMS [4. 9. 5.] mrad/s, acc spread [5. 7. 5.] mg
+  ID 53 right_ankle      w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.95 deg, delay 120 ms, load -85..85
+      trunk motion (IMU, 800 samples): gyro RMS [2. 2. 2.] mrad/s, acc spread [2. 2. 3.] mg
+  ID 53 right_ankle      c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.64 deg, delay 38 ms, load -337..409
+      trunk motion (IMU, 800 samples): gyro RMS [2. 2. 2.] mrad/s, acc spread [2. 2. 2.] mg
+  ID 53 right_ankle      s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.65 deg, delay 30 ms, load -500..952
+      trunk motion (IMU, 800 samples): gyro RMS [4. 9. 5.] mrad/s, acc spread [4. 6. 5.] mg
+  ID 53 right_ankle      w sl 32 mg0: 3200 samples @400 Hz, 0 late, 1 missed reads, tracking RMS 0.44 deg, delay 35 ms, load -85..91
+      trunk motion (IMU, 800 samples): gyro RMS [2. 2. 2.] mrad/s, acc spread [2. 2. 2.] mg
+  ID 71 neck_pitch       c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 3.65 deg, delay 52 ms, load -1018..304
+      trunk motion (IMU, 800 samples): gyro RMS [ 14. 183.  22.] mrad/s, acc spread [36. 22. 50.] mg
+  ID 71 neck_pitch       s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 3.50 deg, delay 42 ms, load -1012..848
+      trunk motion (IMU, 800 samples): gyro RMS [ 19. 233.  28.] mrad/s, acc spread [43. 32. 62.] mg
+  ID 71 neck_pitch       w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 3.27 deg, delay 155 ms, load -917..-165
+      trunk motion (IMU, 800 samples): gyro RMS [ 9. 63. 12.] mrad/s, acc spread [17. 14. 26.] mg
+  ID 71 neck_pitch       c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 5.88 deg, delay 72 ms, load -973..45
+      trunk motion (IMU, 800 samples): gyro RMS [ 13. 112.  15.] mrad/s, acc spread [21. 14. 31.] mg
+  ID 71 neck_pitch       s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 5.96 deg, delay 75 ms, load -995..399
+      trunk motion (IMU, 800 samples): gyro RMS [ 12. 150.  22.] mrad/s, acc spread [34. 29. 39.] mg
+  ID 71 neck_pitch       w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 6.03 deg, delay 198 ms, load -955..-165
+      trunk motion (IMU, 800 samples): gyro RMS [ 7. 52.  9.] mrad/s, acc spread [12.  9. 17.] mg
+  ID 71 neck_pitch       c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 5.59 deg, delay 75 ms, load -953..-24
+      trunk motion (IMU, 800 samples): gyro RMS [ 12. 109.  14.] mrad/s, acc spread [20. 13. 30.] mg
+  ID 71 neck_pitch       s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 5.39 deg, delay 70 ms, load -1006..495
+      trunk motion (IMU, 800 samples): gyro RMS [ 12. 164.  22.] mrad/s, acc spread [35. 29. 44.] mg
+  ID 71 neck_pitch       w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 5.39 deg, delay 198 ms, load -885..-171
+      trunk motion (IMU, 800 samples): gyro RMS [ 7. 50.  9.] mrad/s, acc spread [12.  9. 17.] mg
+  ID 63 head_pitch       c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.47 deg, delay 48 ms, load -379..673
+      trunk motion (IMU, 800 samples): gyro RMS [ 8. 87. 15.] mrad/s, acc spread [18. 15. 18.] mg
+  ID 63 head_pitch       s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.49 deg, delay 35 ms, load -949..1012
+      trunk motion (IMU, 800 samples): gyro RMS [ 12. 164.  25.] mrad/s, acc spread [36. 27. 43.] mg
+  ID 63 head_pitch       w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.01 deg, delay 120 ms, load 69..315
+      trunk motion (IMU, 800 samples): gyro RMS [ 3. 24.  5.] mrad/s, acc spread [7. 6. 6.] mg
+  ID 63 head_pitch       c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.46 deg, delay 52 ms, load -257..665
+      trunk motion (IMU, 800 samples): gyro RMS [ 6. 76. 12.] mrad/s, acc spread [14. 11. 14.] mg
+  ID 63 head_pitch       s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.55 deg, delay 38 ms, load -955..618
+      trunk motion (IMU, 800 samples): gyro RMS [ 11. 152.  21.] mrad/s, acc spread [33. 22. 39.] mg
+  ID 63 head_pitch       w sl 32 mg2: 3200 samples @400 Hz, 0 late, 1 missed reads, tracking RMS 2.00 deg, delay 115 ms, load 75..315
+      trunk motion (IMU, 800 samples): gyro RMS [ 3. 26.  5.] mrad/s, acc spread [7. 7. 7.] mg
+  ID 63 head_pitch       c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.13 deg, delay 48 ms, load -368..641
+      trunk motion (IMU, 800 samples): gyro RMS [ 6. 78. 13.] mrad/s, acc spread [16. 16. 17.] mg
+  ID 63 head_pitch       s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.13 deg, delay 35 ms, load -1023..983
+      trunk motion (IMU, 800 samples): gyro RMS [ 11. 158.  21.] mrad/s, acc spread [31. 20. 37.] mg
+  ID 63 head_pitch       w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.47 deg, delay 118 ms, load 69..315
+      trunk motion (IMU, 800 samples): gyro RMS [ 3. 24.  5.] mrad/s, acc spread [7. 6. 7.] mg
+  ID 62 head_yaw         c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.38 deg, delay 25 ms, load -686..664
+      trunk motion (IMU, 800 samples): gyro RMS [24. 41. 80.] mrad/s, acc spread [ 76. 116.  33.] mg
+  ID 62 head_yaw         s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.07 deg, delay 42 ms, load -493..608
+      trunk motion (IMU, 800 samples): gyro RMS [18. 36. 48.] mrad/s, acc spread [45. 66. 26.] mg
+  ID 62 head_yaw         w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.88 deg, delay 102 ms, load -177..93
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 13. 11.] mrad/s, acc spread [13. 17. 11.] mg
+  ID 62 head_yaw         c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.07 deg, delay 52 ms, load -394..342
+      trunk motion (IMU, 800 samples): gyro RMS [ 8. 24. 23.] mrad/s, acc spread [22. 31. 14.] mg
+  ID 62 head_yaw         s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.85 deg, delay 38 ms, load -544..851
+      trunk motion (IMU, 800 samples): gyro RMS [23. 33. 54.] mrad/s, acc spread [51. 82. 23.] mg
+  ID 62 head_yaw         w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.91 deg, delay 85 ms, load -139..182
+      trunk motion (IMU, 800 samples): gyro RMS [ 4.  8. 12.] mrad/s, acc spread [13. 18.  7.] mg
+  ID 62 head_yaw         c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.79 deg, delay 42 ms, load -369..374
+      trunk motion (IMU, 800 samples): gyro RMS [11. 27. 30.] mrad/s, acc spread [27. 40. 17.] mg
+  ID 62 head_yaw         s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.09 deg, delay 42 ms, load -704..499
+      trunk motion (IMU, 800 samples): gyro RMS [19. 40. 48.] mrad/s, acc spread [44. 68. 24.] mg
+  ID 62 head_yaw         w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.77 deg, delay 52 ms, load -143..133
+      trunk motion (IMU, 800 samples): gyro RMS [ 7. 26. 20.] mrad/s, acc spread [21. 30. 12.] mg
+  ID 21 head_roll        c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.10 deg, delay 35 ms, load -698..498
+      trunk motion (IMU, 800 samples): gyro RMS [36. 30. 29.] mrad/s, acc spread [33. 48. 26.] mg
+  ID 21 head_roll        s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.95 deg, delay 35 ms, load -1006..839
+      trunk motion (IMU, 800 samples): gyro RMS [46. 37. 33.] mrad/s, acc spread [32. 55. 31.] mg
+  ID 21 head_roll        w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.02 deg, delay 135 ms, load -149..123
+      trunk motion (IMU, 800 samples): gyro RMS [5. 5. 7.] mrad/s, acc spread [ 9. 12.  5.] mg
+  ID 21 head_roll        c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.99 deg, delay 48 ms, load -614..533
+      trunk motion (IMU, 800 samples): gyro RMS [24. 20. 21.] mrad/s, acc spread [24. 35. 17.] mg
+  ID 21 head_roll        s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.90 deg, delay 35 ms, load -758..1018
+      trunk motion (IMU, 800 samples): gyro RMS [42. 32. 30.] mrad/s, acc spread [30. 48. 27.] mg
+  ID 21 head_roll        w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.16 deg, delay 152 ms, load -165..143
+      trunk motion (IMU, 800 samples): gyro RMS [4. 4. 5.] mrad/s, acc spread [6. 9. 4.] mg
+  ID 21 head_roll        c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.67 deg, delay 38 ms, load -658..526
+      trunk motion (IMU, 800 samples): gyro RMS [25. 22. 23.] mrad/s, acc spread [26. 39. 19.] mg
+  ID 21 head_roll        s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.71 deg, delay 32 ms, load -368..1018
+      trunk motion (IMU, 800 samples): gyro RMS [43. 32. 30.] mrad/s, acc spread [29. 50. 27.] mg
+  ID 21 head_roll        w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.64 deg, delay 72 ms, load -91..123
+      trunk motion (IMU, 800 samples): gyro RMS [4. 4. 6.] mrad/s, acc spread [7. 9. 4.] mg
+saved in analysis/sysid_rx28/installed/2026-11-10
+
+# run 2 (after freeing the foot): 41 right hip pitch, 52 right knee, 53 right ankle redone; 71 neck pitch overheated (80 C, holding the face-down head for the whole session: shut down in the steps test), stopped there; 63 head pitch partly
+mode hold
+  ID 41 right_hip_pitch  c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.47 deg, delay 28 ms, load -675..681
+  ID 41 right_hip_pitch  s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.07 deg, delay 35 ms, load -983..995
+  ID 41 right_hip_pitch  w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.06 deg, delay 35 ms, load -22..283
+  ID 41 right_hip_pitch  c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.10 deg, delay 45 ms, load -440..516
+  ID 41 right_hip_pitch  s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.28 deg, delay 35 ms, load -383..790
+  ID 41 right_hip_pitch  w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.52 deg, delay 78 ms, load 5..219
+  ID 41 right_hip_pitch  c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.72 deg, delay 35 ms, load -329..528
+  ID 41 right_hip_pitch  s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.95 deg, delay 38 ms, load -775..1001
+  ID 41 right_hip_pitch  w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.96 deg, delay 72 ms, load 0..213
+  ID 52 right_knee       c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.51 deg, delay 35 ms, load -460..362
+  ID 52 right_knee       s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.90 deg, delay 30 ms, load -1023..824
+  ID 52 right_knee       w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.99 deg, delay 108 ms, load -155..160
+  ID 52 right_knee       c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.86 deg, delay 42 ms, load -385..388
+  ID 52 right_knee       s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.00 deg, delay 32 ms, load -608..830
+  ID 52 right_knee       w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.25 deg, delay 135 ms, load -149..53
+  ID 52 right_knee       c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.50 deg, delay 32 ms, load -486..373
+  ID 52 right_knee       s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.76 deg, delay 30 ms, load -371..1012
+  ID 52 right_knee       w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.81 deg, delay 52 ms, load -128..79
+  ID 53 right_ankle      c sl 16 mg2: 3200 samples @400 Hz, 0 late, 1 missed reads, tracking RMS 1.47 deg, delay 35 ms, load -473..353
+  ID 53 right_ankle      s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.60 deg, delay 30 ms, load -938..507
+  ID 53 right_ankle      w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.85 deg, delay 100 ms, load -96..85
+  ID 53 right_ankle      c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.71 deg, delay 42 ms, load -420..251
+  ID 53 right_ankle      s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.70 deg, delay 30 ms, load -1018..630
+  ID 53 right_ankle      w sl 32 mg2: 3200 samples @400 Hz, 0 late, 1 missed reads, tracking RMS 0.96 deg, delay 120 ms, load -85..85
+  ID 53 right_ankle      c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.37 deg, delay 32 ms, load -364..397
+  ID 53 right_ankle      s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.73 deg, delay 30 ms, load -463..587
+  ID 53 right_ankle      w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.44 deg, delay 35 ms, load -79..85
+  ID 71 neck_pitch       c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 3.86 deg, delay 55 ms, load -1019..258
+  ID 71 neck_pitch       s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 3.63 deg, delay 50 ms, load -1001..815
+  ID 71 neck_pitch       w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 3.45 deg, delay 165 ms, load -964..-165
+  ID 71 neck_pitch       c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 6.17 deg, delay 72 ms, load -994..-214
+  ID 71 neck_pitch       s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 6.27 deg, delay 75 ms, load -1012..-130
+  ID 71 neck_pitch       w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 6.30 deg, delay 198 ms, load -987..-160
+  ID 71 neck_pitch       c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 5.79 deg, delay 78 ms, load -956..-39
+  ID 71 neck_pitch       s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 73.55 deg, delay 128 ms, load -1012..0
+  ID 71 neck_pitch       w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 5.69 deg, delay 198 ms, load -949..-224
+
+[exited with code 0]
+
+# run 3 (neck cooled to 54 C): right hip yaw (22) and roll (61) redone with the foot free; the mouth (32) around 12 deg (chirp +-4, steps +-6, sweep +-12)
+  ID 22 right_hip_yaw    c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.55 deg, delay 32 ms, load -438..390
+      trunk motion (IMU, 800 samples): gyro RMS [11. 18.  9.] mrad/s, acc spread [11. 15.  7.] mg
+  ID 22 right_hip_yaw    s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.95 deg, delay 30 ms, load -915..964
+      trunk motion (IMU, 800 samples): gyro RMS [27. 51. 28.] mrad/s, acc spread [25. 37. 22.] mg
+  ID 22 right_hip_yaw    w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.19 deg, delay 35 ms, load -149..17
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 19.  7.] mrad/s, acc spread [10. 11.  6.] mg
+  ID 22 right_hip_yaw    c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.00 deg, delay 45 ms, load -452..350
+      trunk motion (IMU, 800 samples): gyro RMS [ 7. 13.  6.] mrad/s, acc spread [ 8. 10.  8.] mg
+  ID 22 right_hip_yaw    s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.02 deg, delay 32 ms, load -672..824
+      trunk motion (IMU, 800 samples): gyro RMS [25. 39. 24.] mrad/s, acc spread [24. 32. 16.] mg
+  ID 22 right_hip_yaw    w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.50 deg, delay 60 ms, load -149..11
+      trunk motion (IMU, 800 samples): gyro RMS [3. 6. 4.] mrad/s, acc spread [5. 7. 4.] mg
+  ID 22 right_hip_yaw    c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.62 deg, delay 35 ms, load -522..280
+      trunk motion (IMU, 800 samples): gyro RMS [15. 43. 28.] mrad/s, acc spread [27. 41. 20.] mg
+  ID 22 right_hip_yaw    s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.85 deg, delay 32 ms, load -703..571
+      trunk motion (IMU, 800 samples): gyro RMS [26. 41. 22.] mrad/s, acc spread [26. 31. 18.] mg
+  ID 22 right_hip_yaw    w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.94 deg, delay 62 ms, load -149..53
+      trunk motion (IMU, 800 samples): gyro RMS [4. 6. 5.] mrad/s, acc spread [6. 8. 4.] mg
+  ID 61 right_hip_roll   c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.60 deg, delay 38 ms, load -541..467
+      trunk motion (IMU, 800 samples): gyro RMS [22. 32. 18.] mrad/s, acc spread [19. 25. 16.] mg
+  ID 61 right_hip_roll   s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.73 deg, delay 32 ms, load -1023..961
+      trunk motion (IMU, 800 samples): gyro RMS [44. 36. 50.] mrad/s, acc spread [50. 68. 27.] mg
+  ID 61 right_hip_roll   w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.00 deg, delay 138 ms, load -149..117
+      trunk motion (IMU, 800 samples): gyro RMS [ 8. 20.  7.] mrad/s, acc spread [ 9. 10.  9.] mg
+  ID 61 right_hip_roll   c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.87 deg, delay 45 ms, load -426..364
+      trunk motion (IMU, 800 samples): gyro RMS [11. 11. 12.] mrad/s, acc spread [13. 15.  9.] mg
+  ID 61 right_hip_roll   s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.75 deg, delay 35 ms, load -1018..592
+      trunk motion (IMU, 800 samples): gyro RMS [32. 26. 38.] mrad/s, acc spread [40. 60. 23.] mg
+  ID 61 right_hip_roll   w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.10 deg, delay 155 ms, load -111..123
+      trunk motion (IMU, 800 samples): gyro RMS [5. 5. 6.] mrad/s, acc spread [7. 8. 3.] mg
+  ID 61 right_hip_roll   c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.54 deg, delay 38 ms, load -499..460
+      trunk motion (IMU, 800 samples): gyro RMS [11. 12. 13.] mrad/s, acc spread [13. 17.  8.] mg
+  ID 61 right_hip_roll   s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.75 deg, delay 35 ms, load -1018..344
+      trunk motion (IMU, 800 samples): gyro RMS [34. 27. 37.] mrad/s, acc spread [38. 57. 23.] mg
+  ID 61 right_hip_roll   w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.58 deg, delay 75 ms, load -85..123
+      trunk motion (IMU, 800 samples): gyro RMS [6. 6. 5.] mrad/s, acc spread [6. 7. 4.] mg
+saved in analysis/sysid_rx28/installed/2026-11-10
+  ID 32 mouth            c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.17 deg, delay 28 ms, load -328..485
+      trunk motion (IMU, 800 samples): gyro RMS [5. 5. 5.] mrad/s, acc spread [5. 8. 4.] mg
+  ID 32 mouth            s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.03 deg, delay 45 ms, load -343..378
+      trunk motion (IMU, 800 samples): gyro RMS [5. 6. 5.] mrad/s, acc spread [5. 7. 5.] mg
+  ID 32 mouth            w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.80 deg, delay 125 ms, load -85..91
+      trunk motion (IMU, 800 samples): gyro RMS [5. 4. 4.] mrad/s, acc spread [4. 6. 3.] mg
+  ID 32 mouth            c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.57 deg, delay 40 ms, load -294..330
+      trunk motion (IMU, 800 samples): gyro RMS [5. 4. 4.] mrad/s, acc spread [4. 6. 3.] mg
+  ID 32 mouth            s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.01 deg, delay 45 ms, load -366..400
+      trunk motion (IMU, 800 samples): gyro RMS [5. 6. 5.] mrad/s, acc spread [6. 8. 5.] mg
+  ID 32 mouth            w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.84 deg, delay 138 ms, load -91..64
+      trunk motion (IMU, 800 samples): gyro RMS [5. 4. 4.] mrad/s, acc spread [4. 6. 2.] mg
+  ID 32 mouth            c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.21 deg, delay 30 ms, load -402..333
+      trunk motion (IMU, 800 samples): gyro RMS [7. 8. 8.] mrad/s, acc spread [11. 12. 10.] mg
+  ID 32 mouth            s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.08 deg, delay 52 ms, load -360..395
+      trunk motion (IMU, 800 samples): gyro RMS [6. 8. 5.] mrad/s, acc spread [6. 7. 6.] mg
+  ID 32 mouth            w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.27 deg, delay 30 ms, load -85..59
+      trunk motion (IMU, 800 samples): gyro RMS [5. 4. 3.] mrad/s, acc spread [3. 4. 4.] mg
+saved in analysis/sysid_rx28/installed/2026-11-10
+mouth closed again
+
+# run 4: neck pitch (71) and head pitch (63) with the legs limp and the robot held flat on the floor (gravity (0, 0, -1)), neck 45-48 C; replaces their face-down runs
+  ID 71 neck_pitch       c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.11 deg, delay 45 ms, load -902..840
+      trunk motion (IMU, 800 samples): gyro RMS [ 36. 100.  53.] mrad/s, acc spread [63. 32. 13.] mg
+  ID 71 neck_pitch       s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.26 deg, delay 40 ms, load -1001..966
+      trunk motion (IMU, 800 samples): gyro RMS [26. 90. 30.] mrad/s, acc spread [66. 25. 13.] mg
+  ID 71 neck_pitch       w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.19 deg, delay 62 ms, load -91..347
+      trunk motion (IMU, 800 samples): gyro RMS [4. 9. 3.] mrad/s, acc spread [11.  4.  2.] mg
+  ID 71 neck_pitch       c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.68 deg, delay 62 ms, load -515..771
+      trunk motion (IMU, 800 samples): gyro RMS [10. 36.  7.] mrad/s, acc spread [32. 11.  4.] mg
+  ID 71 neck_pitch       s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.60 deg, delay 52 ms, load -723..1012
+      trunk motion (IMU, 800 samples): gyro RMS [18. 66. 13.] mrad/s, acc spread [58. 18.  8.] mg
+  ID 71 neck_pitch       w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.84 deg, delay 108 ms, load -91..379
+      trunk motion (IMU, 800 samples): gyro RMS [3. 5. 2.] mrad/s, acc spread [6. 3. 2.] mg
+  ID 71 neck_pitch       c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.43 deg, delay 58 ms, load -699..795
+      trunk motion (IMU, 800 samples): gyro RMS [15. 51.  8.] mrad/s, acc spread [45. 14.  6.] mg
+  ID 71 neck_pitch       s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.32 deg, delay 50 ms, load -418..854
+      trunk motion (IMU, 800 samples): gyro RMS [19. 70. 13.] mrad/s, acc spread [61. 19.  9.] mg
+  ID 71 neck_pitch       w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.32 deg, delay 85 ms, load -118..357
+      trunk motion (IMU, 800 samples): gyro RMS [4. 6. 2.] mrad/s, acc spread [7. 4. 2.] mg
+  ID 63 head_pitch       c sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.72 deg, delay 42 ms, load -624..504
+      trunk motion (IMU, 800 samples): gyro RMS [12. 37.  7.] mrad/s, acc spread [34. 12.  5.] mg
+  ID 63 head_pitch       s sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.96 deg, delay 35 ms, load -938..989
+      trunk motion (IMU, 800 samples): gyro RMS [15. 40.  7.] mrad/s, acc spread [43. 14.  4.] mg
+  ID 63 head_pitch       w sl 16 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.93 deg, delay 115 ms, load -149..91
+      trunk motion (IMU, 800 samples): gyro RMS [3. 4. 2.] mrad/s, acc spread [6. 3. 2.] mg
+  ID 63 head_pitch       c sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.99 deg, delay 52 ms, load -412..469
+      trunk motion (IMU, 800 samples): gyro RMS [ 8. 25.  5.] mrad/s, acc spread [24. 10.  3.] mg
+  ID 63 head_pitch       s sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 2.01 deg, delay 38 ms, load -1018..871
+      trunk motion (IMU, 800 samples): gyro RMS [13. 37.  7.] mrad/s, acc spread [40. 12.  5.] mg
+  ID 63 head_pitch       w sl 32 mg2: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.06 deg, delay 128 ms, load -117..96
+      trunk motion (IMU, 800 samples): gyro RMS [2. 3. 2.] mrad/s, acc spread [4. 3. 2.] mg
+  ID 63 head_pitch       c sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.67 deg, delay 40 ms, load -522..492
+      trunk motion (IMU, 800 samples): gyro RMS [10. 30.  5.] mrad/s, acc spread [30. 12.  4.] mg
+  ID 63 head_pitch       s sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 1.84 deg, delay 35 ms, load -1006..732
+      trunk motion (IMU, 800 samples): gyro RMS [13. 42. 11.] mrad/s, acc spread [41. 17.  6.] mg
+  ID 63 head_pitch       w sl 32 mg0: 3200 samples @400 Hz, 0 late, 0 missed reads, tracking RMS 0.59 deg, delay 48 ms, load -133..92
+      trunk motion (IMU, 800 samples): gyro RMS [ 5. 16. 35.] mrad/s, acc spread [13.  6.  3.] mg
+saved in analysis/sysid_rx28/installed/2026-11-10

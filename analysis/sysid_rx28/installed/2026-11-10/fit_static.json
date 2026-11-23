@@ -1,0 +1,28 @@
+{
+ "method": "grid over a global scale of the dynamic-fit kp x COM_X (Nelder-Mead stalled: the 2-count dead band makes the sag cost jagged); matches standing sag per joint (stance.json) and the hip-pitch sign (only with the COM forward)",
+ "chosen": {
+  "kp_scale_of_dynamic_fit": 0.65,
+  "com_x_m": 0.015,
+  "sag_rms_err_deg": 0.74,
+  "sim_stance_pitch_deg": 3.9,
+  "real": {
+   "imu_pitch_deg": 7.3,
+   "encoder_fk_pitch_deg": [
+    4.2,
+    5.4
+   ]
+  }
+ },
+ "kp_x": {
+  "hip_yaw": 0.943,
+  "hip_roll": 1.06,
+  "hip_pitch": 1.84,
+  "knee": 1.027,
+  "ankle": 0.546,
+  "neck_pitch": 0.787,
+  "head_pitch": 1.3,
+  "head_yaw": 1.28,
+  "head_roll": 0.9
+ },
+ "grid": "COM 0/8/15 mm x kp scale 0.45/0.55/0.65: sag RMS 0.99/0.89/0.92, 0.99/0.91/0.87, 1.15/0.80/0.74 deg; hip pitch flexes like the real one only at 15 mm"
+}

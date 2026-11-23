@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XL Duck CAD</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #20232a; color: #ddd; font: 14px system-ui, sans-serif; overflow: hidden; }
+  #info { position: fixed; left: 12px; top: 10px; pointer-events: none; text-shadow: 0 1px 2px #000; }
+  button { font: inherit; color: #ddd; background: #333a46; border: 1px solid #556; border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+  #tog { position: fixed; right: 12px; top: 8px; }
+  #hidepick { position: fixed; left: 12px; top: 34px; display: none; }
+  #panel { position: fixed; right: 12px; top: 46px; bottom: 12px; width: min(300px, calc(100vw - 24px)); display: none;
+           flex-direction: column; gap: 6px; background: #20232aee; border: 1px solid #445; border-radius: 8px; padding: 8px; }
+  #panel.open { display: flex; }
+  #filter { font: inherit; color: #ddd; background: #15171c; border: 1px solid #445; border-radius: 6px; padding: 6px; }
+  #list { overflow-y: auto; flex: 1; }
+  #list label { display: flex; gap: 8px; align-items: center; padding: 3px 2px; white-space: nowrap; }
+  #list label.picked { background: #335577; border-radius: 4px; }
+</style>
+<!-- three from the playground's npm install (serve web/, not web/cad) -->
+<script type="importmap">
+{ "imports": { "three": "../playground/node_modules/three/build/three.module.js",
+               "three/addons/": "../playground/node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="info">loading…</div>
+<button id="tog">parts</button>
+<button id="hidepick">hide</button>
+<div id="panel">
+  <input id="filter" placeholder="filter, e.g. head" autocomplete="off">
+  <div style="display:flex; gap:6px"><button id="showall">show all</button><button id="hidematch">hide listed</button></div>
+  <div id="list"></div>
+</div>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const info = document.getElementById("info");
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(devicePixelRatio);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x20232a);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x404050, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 2.0);
+scene.add(sun);
+const camera = new THREE.PerspectiveCamera(35, 1, 0.005, 50);
+const controls = new OrbitControls(camera, renderer.domElement);
+camera.add(sun);                       // light follows the view
+scene.add(camera);
+sun.position.set(0.5, 1, 1);
+
+function resize() {
+  renderer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+}
+addEventListener("resize", resize);
+resize();
+
+// parts panel: a checkbox per part (hidden ones remembered per model in this browser)
+const panel = document.getElementById("panel"), list = document.getElementById("list"), filter = document.getElementById("filter");
+const hidePick = document.getElementById("hidepick");
+const parts = new Map();                      // name -> mesh
+let hiddenKey;
+function saveHidden() {
+  try { localStorage.setItem(hiddenKey, JSON.stringify([...parts].filter(([, m]) => !m.visible).map(([n]) => n))); } catch (e) {}
+}
+function setVisible(name, v) {
+  const m = parts.get(name); if (!m) return;
+  m.visible = v;
+  const cb = list.querySelector(`input[data-name="${CSS.escape(name)}"]`); if (cb) cb.checked = v;
+  if (!v && picked === m) unpick();
+  saveHidden();
+}
+function buildList() {
+  list.innerHTML = "";
+  for (const name of [...parts.keys()].sort()) {
+    const lab = document.createElement("label"), cb = document.createElement("input");
+    cb.type = "checkbox"; cb.checked = parts.get(name).visible; cb.dataset.name = name;
+    cb.onchange = () => setVisible(name, cb.checked);
+    lab.append(cb, name); lab.dataset.name = name;
+    list.append(lab);
+  }
+  applyFilter();
+}
+function applyFilter() {
+  const f = filter.value.trim().toLowerCase();
+  for (const lab of list.children) lab.style.display = lab.dataset.name.toLowerCase().includes(f) ? "" : "none";
+}
+filter.oninput = applyFilter;
+document.getElementById("tog").onclick = () => panel.classList.toggle("open");
+document.getElementById("showall").onclick = () => { for (const n of parts.keys()) setVisible(n, true); };
+document.getElementById("hidematch").onclick = () => {
+  for (const lab of list.children) if (lab.style.display !== "none") setVisible(lab.dataset.name, false);
+};
+hidePick.onclick = () => { if (picked) setVisible(picked.name, false); };
+addEventListener("keydown", (e) => { if (e.key === "h" && e.target !== filter && picked) setVisible(picked.name, false); });
+
+const MODEL = new URLSearchParams(location.search).get("m") || "xl_duck_rx.glb";   // ?m=other.glb (next to this page)
+new GLTFLoader().load(MODEL + "?" + Date.now(), (g) => {
+  hiddenKey = "xlduck-cad-hidden:" + MODEL;
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(hiddenKey)); } catch (e) {}
+  g.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    o.geometry.computeVertexNormals();
+    if (!o.name) o.name = "part " + parts.size;
+    parts.set(o.name, o);
+    o.visible = saved ? !saved.includes(o.name) : o.name !== "envelope_head";   // the head's envelope: hidden by default
+  });
+  buildList();
+  if (new URLSearchParams(location.search).get("up") === "z") g.scene.rotation.x = -Math.PI / 2;   // z-up exports (?up=z)
+  scene.add(g.scene);
+  const box = new THREE.Box3().setFromObject(g.scene), c = box.getCenter(new THREE.Vector3());
+  const r = box.getSize(new THREE.Vector3()).length();
+  controls.target.copy(c);
+  camera.near = r / 2000; camera.far = r * 20; camera.updateProjectionMatrix();   // any units (m or mm)
+  camera.position.copy(c).add(new THREE.Vector3(0.8, 0.5, 1.0).multiplyScalar(r));
+  info.textContent = "tap a part for its name";
+}, (e) => { info.textContent = `loading… ${(e.loaded / 1e6).toFixed(0)} MB`; },
+   (e) => { info.textContent = "load failed: " + e.message; });
+
+// tap / click (not drag) names the part under it
+const ray = new THREE.Raycaster(), down = new THREE.Vector2();
+let picked = null;
+renderer.domElement.addEventListener("pointerdown", (e) => down.set(e.clientX, e.clientY));
+renderer.domElement.addEventListener("pointerup", (e) => {
+  if (down.distanceTo(new THREE.Vector2(e.clientX, e.clientY)) > 5) return;
+  ray.setFromCamera(new THREE.Vector2(e.clientX / innerWidth * 2 - 1, -e.clientY / innerHeight * 2 + 1), camera);
+  const hit = ray.intersectObjects(scene.children, true).find((h) => h.object.visible && h.object.material.opacity === 1);
+  unpick();
+  picked = hit ? hit.object : null;
+  if (picked) {
+    picked.userData.mat = picked.material;
+    picked.material = picked.material.clone();
+    picked.material.emissive.set(0x335577);
+    const lab = list.querySelector(`label[data-name="${CSS.escape(picked.name)}"]`);
+    if (lab) { lab.classList.add("picked"); lab.scrollIntoView({ block: "nearest" }); }
+  }
+  hidePick.style.display = picked ? "block" : "none";
+  info.textContent = picked ? picked.name : "tap a part for its name";
+});
+function unpick() {
+  if (!picked) return;
+  picked.material = picked.userData.mat;
+  for (const lab of list.querySelectorAll("label.picked")) lab.classList.remove("picked");
+  picked = null;
+  hidePick.style.display = "none";
+  info.textContent = "tap a part for its name";
+}
+
+window.view = { scene, camera, controls };   // console / automation access
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>

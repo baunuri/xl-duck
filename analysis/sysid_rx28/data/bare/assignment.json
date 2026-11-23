@@ -1,0 +1,20 @@
+{
+ "status": "built 2026-10-28: left hip pitch 51 (23 no reply at any baud; 31 retired, worn pot); no spare",
+ "assignment": {
+  "left_knee": 11,
+  "right_knee": 52,
+  "left_hip_pitch": 51,
+  "right_hip_pitch": 41,
+  "left_ankle": 33,
+  "right_ankle": 53,
+  "left_hip_roll": 12,
+  "right_hip_roll": 61,
+  "left_hip_yaw": 43,
+  "right_hip_yaw": 22,
+  "neck_pitch": 71,
+  "head_pitch": 63,
+  "head_yaw": 62,
+  "head_roll": 21,
+  "mouth": 32
+ }
+}

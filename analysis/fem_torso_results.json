@@ -1,0 +1,57 @@
+{
+ "model": "torso spine+deck+bay fused, PLA E=3.5 GPa nu=0.36, Gmsh tet10 0.8-2.0 mm, fixed at the left yaw servo contacts",
+ "masses_kg": {
+  "swing_leg": 0.492,
+  "neck_head": 0.38,
+  "battery": 0.19,
+  "compute": 0.044,
+  "power": 0.018
+ },
+ "cases": {
+  "LC1 walking heel strike (3 g down)": {
+   "max_von_mises_MPa": 2.9,
+   "p99_9_von_mises_MPa": 1.38,
+   "max_displacement_mm": 0.107,
+   "peak_at_mm": [
+    -47.1,
+    37.9,
+    172.1
+   ],
+   "nodes": 241255,
+   "mesher": "gmsh HXT 0.8-2.0 mm tet10",
+   "allowable_MPa": 15.0,
+   "safety_factor_vs_25MPa": 8.62,
+   "ok": true
+  },
+  "LC2 fall landing (10 g down)": {
+   "max_von_mises_MPa": 9.64,
+   "p99_9_von_mises_MPa": 4.59,
+   "max_displacement_mm": 0.356,
+   "peak_at_mm": [
+    -47.1,
+    37.9,
+    172.1
+   ],
+   "nodes": 241766,
+   "mesher": "gmsh HXT 0.8-2.0 mm tet10",
+   "allowable_MPa": 25.0,
+   "safety_factor_vs_25MPa": 2.59,
+   "ok": true
+  },
+  "LC3 side jolt (3 g side + 1 g down)": {
+   "max_von_mises_MPa": 4.93,
+   "p99_9_von_mises_MPa": 1.11,
+   "max_displacement_mm": 0.179,
+   "peak_at_mm": [
+    -75.0,
+    6.0,
+    169.1
+   ],
+   "nodes": 241878,
+   "mesher": "gmsh HXT 0.8-2.0 mm tet10",
+   "allowable_MPa": 15.0,
+   "safety_factor_vs_25MPa": 5.07,
+   "ok": true
+  }
+ }
+}
