@@ -6,6 +6,7 @@ import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import loadMujoco from "./node_modules/@mujoco/mujoco/mujoco.js";
 import * as ort from "./node_modules/onnxruntime-web/dist/ort.wasm.min.mjs";
 import { Sim } from "./sim.js";
+import { Duck } from "./duck.js";
 
 const $ = (id) => document.getElementById(id);
 const fail = (e) => { $("pol").textContent = "ERROR"; $("err").textContent = String(e?.stack || e); throw e; };
@@ -115,6 +116,7 @@ for (const id of ["driveStick", "headStick"]) {
 }
 const keys = new Set();
 addEventListener("keydown", (e) => {
+  if (appFrame) return toApp(e);
   if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT") return;
   keys.add(e.code);
   const arrows = { ArrowUp: [1, 0], ArrowDown: [-1, 0], ArrowLeft: [0, 1], ArrowRight: [0, -1] };
@@ -122,7 +124,7 @@ addEventListener("keydown", (e) => {
   if (e.code === "Backspace") resetReq = true;
   if (e.code.startsWith("Arrow") || e.code === "Backspace") e.preventDefault();
 });
-addEventListener("keyup", (e) => keys.delete(e.code));
+addEventListener("keyup", (e) => (appFrame ? toApp(e) : keys.delete(e.code)));
 addEventListener("blur", () => keys.clear());
 let padPrev = [];
 function command() {
@@ -176,6 +178,7 @@ sun.shadow.mapSize.set(1024, 1024);
 Object.assign(sun.shadow.camera, { left: -0.6, right: 0.6, top: 0.6, bottom: -0.6, near: 0.1, far: 5 });
 scene.add(sun, sun.target);
 addEventListener("resize", () => {
+  if (appFrame) { layoutKey = ""; return layout(); }
   camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
   renderer.setSize(innerWidth, innerHeight);
 });
@@ -223,8 +226,9 @@ const ids = Object.fromEntries(Object.keys(cfg.models).map((f) => {
     return [fam === base ? mj.mj_name2id(m, BODY, name) : -1, grp];
   }).filter(([b]) => b >= 0)];
 }));
-const followPrev = new THREE.Vector3();
+const followPrev = new THREE.Vector3(), jawRot = new THREE.Matrix4(), BEAK_SIGN = 1;
 function draw() {
+  if (appFrame && !layout()) return;
   const d = sim.d, p = d.xpos, R = d.xmat;
   for (const grp of bodies.values()) grp.visible = false;
   for (const [b, grp] of ids[sim.famKey]) {
@@ -232,6 +236,9 @@ function draw() {
     const i = 3 * b, r = 9 * b;
     grp.matrix.set(R[r], R[r + 1], R[r + 2], p[i], R[r + 3], R[r + 4], R[r + 5], p[i + 1], R[r + 6], R[r + 7], R[r + 8], p[i + 2], 0, 0, 0, 1);
   }
+  // ponytail: the beak is welded in the exported models ("jaw" body, frame on the hinge): open it in the drawing only
+  const jaw = bodies.get("jaw");
+  if (duck && jaw) jaw.matrix.multiply(jawRot.makeRotationY(BEAK_SIGN * duck.mouthDeg * Math.PI / 180));
   const trunk = new THREE.Vector3(p[3], p[4], 0.14);   // follow the trunk in the plane, keep the user's orbit
   camera.position.add(trunk.clone().sub(followPrev));
   controls.target.copy(trunk);
@@ -239,6 +246,56 @@ function draw() {
   sun.position.set(trunk.x + 1, trunk.y - 0.7, 2); sun.target.position.copy(trunk);
   controls.update();
   renderer.render(scene, camera);
+}
+
+// ---------- phone app (?app): the firmware's own page (app.html, make_app.py) drives the sim through duck.js ----------
+// Desktop: the sim beside the phone. Phone: the page is the app, the 3D duck drawn over its Drive view.
+let duck = null, appFrame = null, layoutKey = "";
+const PHONE = matchMedia("(max-width: 760px), (pointer: coarse)");
+if (Q.has("app")) {
+  $("policy").value = "auto_robot" in AUTOS ? "auto_robot" : "auto";
+  $("start").value = "stand";
+  duck = window.duck = new Duck(sim, AUTOS[$("policy").value], await get("songs.json").then((r) => r.json()));
+  window.duckFetch = (u) => duck.handle(u);
+  const phone = () => { document.body.classList.toggle("phone", PHONE.matches); layoutKey = ""; };
+  PHONE.addEventListener("change", phone); phone();
+  document.body.classList.add("app");
+  appFrame = Object.assign(document.createElement("iframe"), { id: "app", src: "./app.html", title: "XL-Duck phone app" });
+  document.body.append(appFrame);
+  // sound: the firmware's voice (voice.js), started by the first touch / key (browsers allow audio only then)
+  let audio = null;
+  const unlock = async () => {
+    if (audio) return audio.resume();
+    audio = new AudioContext();
+    await audio.audioWorklet.addModule("./voice.js");
+    const node = new AudioWorkletNode(audio, "duck-voice", { outputChannelCount: [1] });
+    node.connect(audio.destination);
+    node.port.postMessage({ init: { quack: await get("quack.json").then((r) => r.json()), songs: duck.songs } });
+    duck.attachVoice(node.port);
+  };
+  for (const ev of ["pointerdown", "keydown"]) addEventListener(ev, unlock, true);
+  appFrame.addEventListener("load", () => {
+    for (const ev of ["pointerdown", "keydown"]) appFrame.contentWindow.addEventListener(ev, unlock, true);
+  });
+}
+function toApp(e) {   // keys pressed over the sim go to the app (WASD / arrows drive, IJKL head, space limp)
+  appFrame.contentWindow.dispatchEvent(new KeyboardEvent(e.type, { key: e.key }));
+  if (e.key.startsWith("Arrow") || e.key === " ") e.preventDefault();
+}
+function viewRect() {   // where the sim draws: left of the phone, or over the app's Drive view (null: not on screen)
+  if (!PHONE.matches) return [0, 0, Math.max(200, innerWidth - 440), innerHeight];
+  const r = appFrame.contentDocument?.getElementById("view")?.getBoundingClientRect();
+  return r && r.width > 0 && r.height > 0 ? [r.left, r.top, r.width, r.height] : null;
+}
+function layout() {
+  const r = viewRect(), c = renderer.domElement;
+  c.style.display = r ? "" : "none";
+  if (!r || r.join() === layoutKey) return !!r;
+  layoutKey = r.join();
+  Object.assign(c.style, { position: "absolute", left: `${r[0]}px`, top: `${r[1]}px` });
+  renderer.setSize(r[2], r[3]);
+  camera.aspect = r[2] / r[3]; camera.updateProjectionMatrix();
+  return true;
 }
 
 // ---------- loop: 50 Hz policy ticks paced to wall time, render every frame ----------
@@ -255,7 +312,8 @@ async function frame() {
       else sim.setTask(mode());
       sim.reset($("start").value);
       followPrev.set(sim.d.xpos[3], sim.d.xpos[4], 0.14);
-      camera.position.set(followPrev.x - 0.7, followPrev.y - 0.9, 0.5);
+      const k = appFrame && PHONE.matches ? 0.6 : 1;   // the phone's small view: closer
+      camera.position.set(followPrev.x - 0.7 * k, followPrev.y - 0.9 * k, 0.5 * k);
       simT = 0; wall0 = performance.now();
     }
     const wall = (performance.now() - wall0) / 1000;
@@ -264,6 +322,7 @@ async function frame() {
       const c = command();
       cmd = c.twist;
       if (shoveReq) { const s = +$("push").value; sim.shove(s * shoveReq[0], s * shoveReq[1]); shoveReq = null; }
+      if (duck) { const [c, p, ov] = duck.tick(); cmd = c; await sim.step(c, p, ov); simT += TICK; continue; }
       if (sitReq && AUTOS[mode()]) {   // sit: on the pair's stand model; stand up: its stand net gets up from there
         if (sim.sitting) sim.standUp();
         else { sim.setTask(AUTOS[mode()][1]); sim.sit(); }

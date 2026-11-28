@@ -18,7 +18,7 @@ Photos, videos and the story: **[baunuri.com/xlduck](https://baunuri.com/xlduck/
 | `analysis/` | RX-28 system identification (scripts and fitted results), torque budget, torso FEM |
 | `tools/` | bench tools: servo scan / centering, accelerometer and mouth calibration, Wi-Fi log, sysid runs |
 | `music/`, `tools/midi2song.py` | the songs it sings (Bach, from the Mutopia Project; see `music/README.md`) |
-| `web/` | a browser playground for the sim and a CAD viewer |
+| `web/` | a browser playground for the sim (with a demo of the phone page driving it, `?app`) and a CAD viewer |
 | `docs/` | the design notes (`design-notes.md`, the build log from the first XL430 design on), the torso (`torso.md`), the voice |
 
 ## Hardware

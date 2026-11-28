@@ -119,10 +119,18 @@ export class Sim {
   get sitting() { return this.sitT != null; }
 
   // One 50 Hz tick. cmd: [vx, vy, wz] (the stand task gets zeros, as play.py); pose: head 4 + body 6 commands.
-  async step(cmd, pose) {
+  // override (duck.js, the firmware's non-policy modes): a 14-joint target held with the servo model, or "limp" (no torque).
+  async step(cmd, pose, override = null) {
     const { mj, m, d, f, cfg } = this;
     let target;
-    if (this.sitting) {
+    if (override === "limp") {
+      d.qfrc_applied.fill(0);
+      for (let s = 0; s < cfg.decimation; s++) mj.mj_step(m, d);
+      this.prevTarget = null;
+      return;
+    }
+    if (override) target = override;
+    else if (this.sitting) {
       const K = [this.sitFrom, f.home, f.home, cfg.sit.squat, cfg.sit.cradle], S = cfg.sit.segs;
       let s = 0, t = Math.min(++this.sitT, S.reduce((x, y) => x + y));
       while (s < 3 && t > S[s]) t -= S[s++];

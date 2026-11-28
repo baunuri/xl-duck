@@ -31,3 +31,16 @@ kill $(cat .server.pid)                                   # stop (from web/playg
 ```
 
 Open `http://<this machine's LAN IP>:8765/` (`hostname -I`). Re-exporting needs no server restart; reload the page (serve.py sends no-cache, so a reload gets the new files).
+
+## Phone app demo (`?app`)
+
+The firmware's own phone page drives the sim: `make_app.py` turns `firmware/duck/page.h` into `app.html` (plus
+`assets/songs.json` and `assets/quack.json` from `songs.h` and `quack_lpc.h`), and its `fetch` lands in `duck.js`. That file
+emulates the firmware side: the `/c`, `/n` and `/songs` handlers; Limp, Stance, Sit and Walk with get-up; the head animations; and the
+singing head and beak. `voice.js` is an AudioWorklet port of `voice.h` (quacks, keyboard, songs). Desktop puts the phone
+beside the sim; on a phone the app is full screen and the sim draws over its Drive view. Rerun `python3 make_app.py`
+after editing page.h, songs.h or quack_lpc.h. Checks: `node duck_check.mjs` (modes, walking, through the page's
+requests) and `node voice_parity.mjs` (voice.js against voice.h compiled with g++).
+Not emulated: gamepad, skate (no web skate model), IMU calibration, OTA, servo health (status reports a healthy duck).
+The beak is welded in the exported models; main.js opens it in the drawing (the "jaw" body about its hinge).
+Website copy: `python3 export_site.py <website>/xlduck/sim`.
