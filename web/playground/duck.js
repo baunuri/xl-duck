@@ -29,10 +29,11 @@ const SIMJ = [0, 1, 2, 3, 4, 9, 10, 11, 12, 13, 5, 6, 7, 8, -1], DIR = [1, 1, -1
 const HEAD = [6, 7, 8];   // head pitch, yaw, roll in joint_order
 const SYN = ["sa", "sr", "ss", "sv", "sb", "st"], SYN_LO = [10, 10, 0, 0, 0, 0], SYN_HI = [250, 250, 100, 50, 100, 100];
 // Tune settings the page shows; the ones the sim uses: vm (page side), bk, tm, nt, vol. [lo, hi, default]
-// ponytail: vm 30, not the firmware's 20: in the sim, walk_robot settled in stance never starts stepping on a slewed 0.2 m/s
-// (0.3 does); the page takes the default from the status like any saved setting
+// Demo defaults (not the firmware's 20 / 0): Stick top speed 0.6 m/s (walk still caps at 0.4), Backward max 0.4 m/s.
+// Also needed: in the sim, walk_robot settled in stance never starts stepping on a slewed 0.2 m/s. The page takes these
+// from the status like any saved setting
 const SET = { cm: [0, 16, 2], hs: [10, 250, 90], cs: [2, 128, 32], js: [0, 100, 0], hcs: [2, 128, 32], hcm: [0, 16, 2], hjs: [0, 100, 0],
-  bk: [0, 40, 0], tm: [20, 100, 100], nt: [0, 20, 0], vm: [5, 60, 30], vol: [0, 100, 40] };
+  bk: [0, 40, 40], tm: [20, 100, 100], nt: [0, 20, 0], vm: [5, 60, 60], vol: [0, 100, 40] };
 
 export class Duck {
   // sim: sim.js Sim; pair: [walk task, get-up task]; songs: assets/songs.json; voice: an AudioWorkletNode's port or null
